@@ -1,35 +1,38 @@
 [
  {
+  "guid": "fvr-2026-12-06-ca-hsr-track",
+  "title": "California High Speed Rail First Track Update",
+  "description": "The market asks if the California High Speed Rail Authority will announce permanent mainline track laid before January 1 2027 or April 1 2027 (KXCAHSR-26AUG). Three models put final yes probabilities around 35 to 40 percent for January and 80 to 85 percent for April with rail certification as the main open question.",
+  "path": "episodes/fvr-2026-12-06-ca-hsr-track.mp3",
+  "length": 19009710,
+  "duration": "00:39:34",
+  "seconds": 2374,
+  "pubDate": "Sun, 06 Dec 2026 16:26:38 GMT",
+  "published_utc": "2026-12-06T16:26:38.195753+00:00",
+  "chapters": "episodes/fvr-2026-12-06-ca-hsr-track.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-06-pr-statehood-house",
+  "title": "Puerto Rico House Status Bill Outlook",
+  "description": "Three analysts assess the odds of the House passing a qualifying Puerto Rico status or statehood bill before April 1 2027, July 1 2027 and January 1 2028 (KXPRSTATEHOUSE). The blind summary and fact-check show broad agreement on the current bill's status and the main bottlenecks but differ on timing and political priority.",
+  "path": "episodes/fvr-2026-12-06-pr-statehood-house.mp3",
+  "length": 19250326,
+  "duration": "00:40:04",
+  "seconds": 2404,
+  "pubDate": "Sun, 06 Dec 2026 16:26:38 GMT",
+  "published_utc": "2026-12-06T16:26:38.075622+00:00",
+  "chapters": "episodes/fvr-2026-12-06-pr-statehood-house.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-05-sports-strategy-review",
   "title": "Sports Strategy Review",
   "description": "A complete spoken review of the multi-model sports-trading research dated December 6, 2026. It covers the first-time-reader synthesis and the final combined summary: ranked plans, thresholds, agreements and disagreements, the live-test gate and dates, and the merged plan. Not a fair-value report.",
   "path": "episodes/fvr-2026-12-05-sports-strategy-review.mp3",
-  "length": 34266378,
+  "length": 34301978,
   "duration": "01:11:23",
   "seconds": 4283,
   "pubDate": "Sun, 06 Dec 2026 15:46:08 GMT",
-  "published_utc": "2026-12-06T15:46:08.578903+00:00"
- },
- {
-  "guid": "fvr-2026-12-06-pr-statehood-house",
-  "title": "House Action on Puerto Rico Status Bill",
-  "description": "Three analysts assess the odds of the House passing a qualifying Puerto Rico status bill before April 1 2027, July 1 2027 and January 1 2028 (KXPRSTATEHOUSE).",
-  "path": "episodes/fvr-2026-12-06-pr-statehood-house.mp3",
-  "length": 5239259,
-  "duration": "00:10:55",
-  "seconds": 655,
-  "pubDate": "Sun, 06 Dec 2026 15:26:02 GMT",
-  "published_utc": "2026-12-06T15:26:02.409817+00:00"
- },
- {
-  "guid": "fvr-2026-12-06-ca-hsr-track",
-  "title": "California High Speed Rail First Track Outlook",
-  "description": "Fair-value probabilities for the California high-speed rail first-track market (CAHSR), with final estimates from three models on the January 1 and April 1 2027 strikes.",
-  "path": "episodes/fvr-2026-12-06-ca-hsr-track.mp3",
-  "length": 6493602,
-  "duration": "00:13:32",
-  "seconds": 812,
-  "pubDate": "Sun, 06 Dec 2026 15:25:58 GMT",
-  "published_utc": "2026-12-06T15:25:58.759411+00:00"
+  "published_utc": "2026-12-06T15:46:08.578903+00:00",
+  "chapters": "episodes/fvr-2026-12-05-sports-strategy-review.chapters.json"
  }
 ]

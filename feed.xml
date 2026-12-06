@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>Fair Value Reports</title>
     <link>https://kennethdeneau.github.io/fair-value-reports/</link>
@@ -20,31 +20,34 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>California High Speed Rail First Track Update</title>
+      <description>The market asks if the California High Speed Rail Authority will announce permanent mainline track laid before January 1 2027 or April 1 2027 (KXCAHSR-26AUG). Three models put final yes probabilities around 35 to 40 percent for January and 80 to 85 percent for April with rail certification as the main open question.</description>
+      <pubDate>Sun, 06 Dec 2026 16:26:38 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-06-ca-hsr-track</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-ca-hsr-track.mp3" length="19009710" type="audio/mpeg"/>
+      <itunes:duration>00:39:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-ca-hsr-track.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Puerto Rico House Status Bill Outlook</title>
+      <description>Three analysts assess the odds of the House passing a qualifying Puerto Rico status or statehood bill before April 1 2027, July 1 2027 and January 1 2028 (KXPRSTATEHOUSE). The blind summary and fact-check show broad agreement on the current bill's status and the main bottlenecks but differ on timing and political priority.</description>
+      <pubDate>Sun, 06 Dec 2026 16:26:38 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-06-pr-statehood-house</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-pr-statehood-house.mp3" length="19250326" type="audio/mpeg"/>
+      <itunes:duration>00:40:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-pr-statehood-house.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Sports Strategy Review</title>
       <description>A complete spoken review of the multi-model sports-trading research dated December 6, 2026. It covers the first-time-reader synthesis and the final combined summary: ranked plans, thresholds, agreements and disagreements, the live-test gate and dates, and the merged plan. Not a fair-value report.</description>
       <pubDate>Sun, 06 Dec 2026 15:46:08 GMT</pubDate>
       <guid isPermaLink="false">fvr-2026-12-05-sports-strategy-review</guid>
-      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review.mp3" length="34266378" type="audio/mpeg"/>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review.mp3" length="34301978" type="audio/mpeg"/>
       <itunes:duration>01:11:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>House Action on Puerto Rico Status Bill</title>
-      <description>Three analysts assess the odds of the House passing a qualifying Puerto Rico status bill before April 1 2027, July 1 2027 and January 1 2028 (KXPRSTATEHOUSE).</description>
-      <pubDate>Sun, 06 Dec 2026 15:26:02 GMT</pubDate>
-      <guid isPermaLink="false">fvr-2026-12-06-pr-statehood-house</guid>
-      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-pr-statehood-house.mp3" length="5239259" type="audio/mpeg"/>
-      <itunes:duration>00:10:55</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>California High Speed Rail First Track Outlook</title>
-      <description>Fair-value probabilities for the California high-speed rail first-track market (CAHSR), with final estimates from three models on the January 1 and April 1 2027 strikes.</description>
-      <pubDate>Sun, 06 Dec 2026 15:25:58 GMT</pubDate>
-      <guid isPermaLink="false">fvr-2026-12-06-ca-hsr-track</guid>
-      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-ca-hsr-track.mp3" length="6493602" type="audio/mpeg"/>
-      <itunes:duration>00:13:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review.chapters.json" type="application/json+chapters"/>
     </item>
   </channel>
 </rss>
