@@ -20,6 +20,15 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>California High Speed Rail First Track Outlook</title>
+      <description>Fair-value probabilities for the California high-speed rail first-track market (CAHSR), with final estimates from three models on the January 1 and April 1 2027 strikes.</description>
+      <pubDate>Sun, 06 Dec 2026 15:25:58 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-06-ca-hsr-track</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-06-ca-hsr-track.mp3" length="6493602" type="audio/mpeg"/>
+      <itunes:duration>00:13:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sports Strategy Review, Part 1 of 5: Blind Summary</title>
       <description>Claude synthesized the three analysts' sports-trading research for a first-time reader. All three agree to put no real money into sports strategies yet and to start by auditing the Kalshi cash-out lead before any live tests or time shifts from politics.</description>
       <pubDate>Sun, 06 Dec 2026 15:25:51 GMT</pubDate>
