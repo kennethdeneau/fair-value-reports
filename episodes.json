@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-07-sports-middle-ground",
+  "title": "Sports Middle-Ground Strategy Review",
+  "description": "The three analysts converged on four shared pricing steps to test the 2.4 percent cash-out edge on Kalshi sports combos but differ on size, how far to extend modeling, and exact targets. This review synthesizes their blind findings, top-five rankings, agreements, open questions, and corrections.",
+  "path": "episodes/fvr-2026-12-07-sports-middle-ground.mp3",
+  "length": 64087721,
+  "duration": "02:13:23",
+  "seconds": 8003,
+  "pubDate": "Sun, 06 Dec 2026 23:16:40 GMT",
+  "published_utc": "2026-12-06T23:16:40.847958+00:00",
+  "chapters": "episodes/fvr-2026-12-07-sports-middle-ground.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-06-ca-hsr-track",
   "title": "California High Speed Rail First Track Update",
   "description": "The market asks if the California High Speed Rail Authority will announce permanent mainline track laid before January 1 2027 or April 1 2027 (KXCAHSR-26AUG). Three models put final yes probabilities around 35 to 40 percent for January and 80 to 85 percent for April with rail certification as the main open question.",
@@ -33,6 +45,6 @@
   "seconds": 4283,
   "pubDate": "Sun, 06 Dec 2026 15:46:08 GMT",
   "published_utc": "2026-12-06T15:46:08.578903+00:00",
-  "chapters": "episodes/fvr-2026-12-05-sports-strategy-review-c.chapters.json"
+  "chapters": "episodes/fvr-2026-12-05-sports-strategy-review.chapters.json"
  }
 ]

@@ -1,0 +1,33 @@
+{
+ "version": "1.2",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "The question and findings"
+  },
+  {
+   "startTime": 356.52,
+   "title": "Top five comparison"
+  },
+  {
+   "startTime": 615.12,
+   "title": "Agreements and disagreements"
+  },
+  {
+   "startTime": 1016.76,
+   "title": "Corrections"
+  },
+  {
+   "startTime": 1073.448,
+   "title": "ChatGPT final analysis"
+  },
+  {
+   "startTime": 4724.976,
+   "title": "Claude final analysis"
+  },
+  {
+   "startTime": 6819.96,
+   "title": "Grok final analysis"
+  }
+ ]
+}

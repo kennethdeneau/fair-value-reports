@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Sports Middle-Ground Strategy Review</title>
+      <description>The three analysts converged on four shared pricing steps to test the 2.4 percent cash-out edge on Kalshi sports combos but differ on size, how far to extend modeling, and exact targets. This review synthesizes their blind findings, top-five rankings, agreements, open questions, and corrections.</description>
+      <pubDate>Sun, 06 Dec 2026 23:16:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-07-sports-middle-ground</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-07-sports-middle-ground.mp3" length="64087721" type="audio/mpeg"/>
+      <itunes:duration>02:13:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-07-sports-middle-ground.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>California High Speed Rail First Track Update</title>
       <description>The market asks if the California High Speed Rail Authority will announce permanent mainline track laid before January 1 2027 or April 1 2027 (KXCAHSR-26AUG). Three models put final yes probabilities around 35 to 40 percent for January and 80 to 85 percent for April with rail certification as the main open question.</description>
       <pubDate>Sun, 06 Dec 2026 16:26:38 GMT</pubDate>
