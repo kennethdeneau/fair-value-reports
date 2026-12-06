@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fair Value Reports</title>
+    <link>https://kennethdeneau.github.io/fair-value-reports/</link>
+    <language>en-us</language>
+    <copyright>Private, unlisted</copyright>
+    <description>Unlisted personal feed: spoken versions of the prediction-market desk's multi-model fair-value research. Not for distribution.</description>
+    <itunes:author>Ken</itunes:author>
+    <itunes:summary>Unlisted personal feed: spoken versions of the prediction-market desk's multi-model fair-value research. Not for distribution.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Ken</itunes:name>
+      <itunes:email>ken.deneau@propher.co</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://kennethdeneau.github.io/fair-value-reports/cover.jpg"/>
+    <image><url>https://kennethdeneau.github.io/fair-value-reports/cover.jpg</url><title>Fair Value Reports</title><link>https://kennethdeneau.github.io/fair-value-reports/</link></image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="News"/>
+    <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sports Strategy Review, Part 1 of 5: Blind Summary</title>
+      <description>Claude synthesized the three analysts' sports-trading research for a first-time reader. All three agree to put no real money into sports strategies yet and to start by auditing the Kalshi cash-out lead before any live tests or time shifts from politics.</description>
+      <pubDate>Sun, 06 Dec 2026 15:25:51 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-05-sports-strategy-review-part1</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review-part1.mp3" length="4563046" type="audio/mpeg"/>
+      <itunes:duration>00:09:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sports Strategy Review, Part 2 of 5: Ranked Plans and Thresholds</title>
+      <description>The three analysts rank research steps for sports trading and set every numeric threshold, stop rule, and deadline for Kalshi cash-outs and the other ideas. This is part two of five.</description>
+      <pubDate>Sun, 06 Dec 2026 15:25:51 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-05-sports-strategy-review-part2</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review-part2.mp3" length="8267700" type="audio/mpeg"/>
+      <itunes:duration>00:17:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sports Strategy Review, Part 3 of 5: Final Combined Summary</title>
+      <description>The analysts agree that no sports lead gets real money today and that Kalshi cash-out buying must pass reconciliation, holdout tests, and shadow runs before any live trades. They differ on how high to rank incentive-paid quoting, the size of the first live test, and several items in Grok's list, with all thresholds stated as each analyst's judgment.</description>
+      <pubDate>Sun, 06 Dec 2026 15:25:51 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-05-sports-strategy-review-part3</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review-part3.mp3" length="8515951" type="audio/mpeg"/>
+      <itunes:duration>00:17:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sports Strategy Review, Part 4 of 5: Disagreements on Gates and Scaling</title>
+      <description>Analysts compare positions on incentive-paid quoting, shadow markouts, stale prices, and scaling rules for sports trading. This part walks through every gate before live money, the kill rule, first steps with size and stops, and merged recommendations.</description>
+      <pubDate>Sun, 06 Dec 2026 15:25:51 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-05-sports-strategy-review-part4</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review-part4.mp3" length="6368251" type="audio/mpeg"/>
+      <itunes:duration>00:13:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sports Strategy Review, Part 5 of 5: Other Leads and Merged Plan</title>
+      <description>This final part of the sports strategy review details the analysts recommendations on incentive-paid quoting and eight other leads, presents the merged operating plan with every deadline through March, evaluates how solid the evidence is, and lists all open factual items. The trader faces four key decisions and must resolve numerous unverified details before any live scaling.</description>
+      <pubDate>Sun, 06 Dec 2026 15:25:51 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-05-sports-strategy-review-part5</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-05-sports-strategy-review-part5.mp3" length="6550068" type="audio/mpeg"/>
+      <itunes:duration>00:13:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
