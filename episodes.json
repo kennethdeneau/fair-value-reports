@@ -1,5 +1,16 @@
 [
  {
+  "guid": "fvr-2026-12-05-sports-strategy-review",
+  "title": "Sports Strategy Review",
+  "description": "A complete spoken review of the multi-model sports-trading research dated December 6, 2026. It covers the first-time-reader synthesis and the final combined summary: ranked plans, thresholds, agreements and disagreements, the live-test gate and dates, and the merged plan. Not a fair-value report.",
+  "path": "episodes/fvr-2026-12-05-sports-strategy-review.mp3",
+  "length": 34266378,
+  "duration": "01:11:23",
+  "seconds": 4283,
+  "pubDate": "Sun, 06 Dec 2026 15:46:08 GMT",
+  "published_utc": "2026-12-06T15:46:08.578903+00:00"
+ },
+ {
   "guid": "fvr-2026-12-06-pr-statehood-house",
   "title": "House Action on Puerto Rico Status Bill",
   "description": "Three analysts assess the odds of the House passing a qualifying Puerto Rico status bill before April 1 2027, July 1 2027 and January 1 2028 (KXPRSTATEHOUSE).",
@@ -20,60 +31,5 @@
   "seconds": 812,
   "pubDate": "Sun, 06 Dec 2026 15:25:58 GMT",
   "published_utc": "2026-12-06T15:25:58.759411+00:00"
- },
- {
-  "guid": "fvr-2026-12-05-sports-strategy-review-part1",
-  "title": "Sports Strategy Review, Part 1 of 5: Blind Summary",
-  "description": "Claude synthesized the three analysts' sports-trading research for a first-time reader. All three agree to put no real money into sports strategies yet and to start by auditing the Kalshi cash-out lead before any live tests or time shifts from politics.",
-  "path": "episodes/fvr-2026-12-05-sports-strategy-review-part1.mp3",
-  "length": 4563046,
-  "duration": "00:09:30",
-  "seconds": 570,
-  "pubDate": "Sun, 06 Dec 2026 15:25:51 GMT",
-  "published_utc": "2026-12-06T15:25:51.979547+00:00"
- },
- {
-  "guid": "fvr-2026-12-05-sports-strategy-review-part2",
-  "title": "Sports Strategy Review, Part 2 of 5: Ranked Plans and Thresholds",
-  "description": "The three analysts rank research steps for sports trading and set every numeric threshold, stop rule, and deadline for Kalshi cash-outs and the other ideas. This is part two of five.",
-  "path": "episodes/fvr-2026-12-05-sports-strategy-review-part2.mp3",
-  "length": 8267700,
-  "duration": "00:17:13",
-  "seconds": 1033,
-  "pubDate": "Sun, 06 Dec 2026 15:25:51 GMT",
-  "published_utc": "2026-12-06T15:25:51.891767+00:00"
- },
- {
-  "guid": "fvr-2026-12-05-sports-strategy-review-part3",
-  "title": "Sports Strategy Review, Part 3 of 5: Final Combined Summary",
-  "description": "The analysts agree that no sports lead gets real money today and that Kalshi cash-out buying must pass reconciliation, holdout tests, and shadow runs before any live trades. They differ on how high to rank incentive-paid quoting, the size of the first live test, and several items in Grok's list, with all thresholds stated as each analyst's judgment.",
-  "path": "episodes/fvr-2026-12-05-sports-strategy-review-part3.mp3",
-  "length": 8515951,
-  "duration": "00:17:44",
-  "seconds": 1064,
-  "pubDate": "Sun, 06 Dec 2026 15:25:51 GMT",
-  "published_utc": "2026-12-06T15:25:51.757187+00:00"
- },
- {
-  "guid": "fvr-2026-12-05-sports-strategy-review-part4",
-  "title": "Sports Strategy Review, Part 4 of 5: Disagreements on Gates and Scaling",
-  "description": "Analysts compare positions on incentive-paid quoting, shadow markouts, stale prices, and scaling rules for sports trading. This part walks through every gate before live money, the kill rule, first steps with size and stops, and merged recommendations.",
-  "path": "episodes/fvr-2026-12-05-sports-strategy-review-part4.mp3",
-  "length": 6368251,
-  "duration": "00:13:16",
-  "seconds": 796,
-  "pubDate": "Sun, 06 Dec 2026 15:25:51 GMT",
-  "published_utc": "2026-12-06T15:25:51.661360+00:00"
- },
- {
-  "guid": "fvr-2026-12-05-sports-strategy-review-part5",
-  "title": "Sports Strategy Review, Part 5 of 5: Other Leads and Merged Plan",
-  "description": "This final part of the sports strategy review details the analysts recommendations on incentive-paid quoting and eight other leads, presents the merged operating plan with every deadline through March, evaluates how solid the evidence is, and lists all open factual items. The trader faces four key decisions and must resolve numerous unverified details before any live scaling.",
-  "path": "episodes/fvr-2026-12-05-sports-strategy-review-part5.mp3",
-  "length": 6550068,
-  "duration": "00:13:39",
-  "seconds": 819,
-  "pubDate": "Sun, 06 Dec 2026 15:25:51 GMT",
-  "published_utc": "2026-12-06T15:25:51.563844+00:00"
  }
 ]
