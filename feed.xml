@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>D.C. Statehood House Passage Outlook</title>
+      <description>The market asks if the House will pass a D.C. statehood bill before July 1, 2027 or January 1, 2028 (KXDCSTATEHOODHOUSE-26NOV). Three models see low odds for the first deadline but better chances by the second, with scheduling by Democratic leadership as the key uncertainty.</description>
+      <pubDate>Tue, 08 Dec 2026 02:40:33 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-07-dc-statehood-house</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-07-dc-statehood-house.mp3" length="16385511" type="audio/mpeg"/>
+      <itunes:duration>00:34:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-07-dc-statehood-house.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Illinois Data Center Regulation Outlook</title>
       <description>Fair values for the Illinois data center regulation market sit in the mid to high thirties for yes. January lame-duck passage supplies most of the probability but faces real hurdles from stakeholder splits and House procedures.</description>
       <pubDate>Tue, 08 Dec 2026 02:34:39 GMT</pubDate>
