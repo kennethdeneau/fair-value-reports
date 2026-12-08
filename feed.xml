@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Illinois Data Center Regulation Outlook</title>
+      <description>Fair values for the Illinois data center regulation market sit in the mid to high thirties for yes. January lame-duck passage supplies most of the probability but faces real hurdles from stakeholder splits and House procedures.</description>
+      <pubDate>Tue, 08 Dec 2026 02:34:39 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-07-il-power-lameduck</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-07-il-power-lameduck.mp3" length="18132924" type="audio/mpeg"/>
+      <itunes:duration>00:37:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-07-il-power-lameduck.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Sports Middle-Ground Strategy Review</title>
       <description>The three analysts converged on four shared pricing steps to test the 2.4 percent cash-out edge on Kalshi sports combos but differ on size, how far to extend modeling, and exact targets. This review synthesizes their blind findings, top-five rankings, agreements, open questions, and corrections.</description>
       <pubDate>Sun, 06 Dec 2026 23:16:40 GMT</pubDate>
