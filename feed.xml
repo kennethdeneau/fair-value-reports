@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Hong Kong Housing Secretary Appointment</title>
+      <description>Three models see low-to-mid teens odds that Hong Kong appoints a new housing secretary before April 1, 2027 (KXHKHOUSINGSEC-27APR). Their final fair values are 16, 12 and 14 percent, an average of 14. The episode includes a hand-written fact-check.</description>
+      <pubDate>Wed, 09 Dec 2026 15:08:01 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-hk-housing-sec</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-housing-sec.mp3" length="16090884" type="audio/mpeg"/>
+      <itunes:duration>00:33:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-housing-sec.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Brazil Senate Vote on Barroso's Supreme Court Successor</title>
       <description>Three models put the chance that Brazil's Senate confirms a successor to Justice Barroso before July 1 2027 at 53, 51 and 53 percent, an average of 52.3. The crux is whether Lula sends a nomination in time. The episode includes a hand-written fact-check.</description>
       <pubDate>Wed, 09 Dec 2026 14:38:03 GMT</pubDate>
