@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ohio SB 61 Becomes Law Outlook</title>
+      <description>Analysts see a 65 to 69 percent chance that Ohio Senate Bill 61 becomes law before 2027 via signature, inaction or veto override. The fact-check mostly confirms key dates, votes and precedents while correcting attendance inferences and adding an extra session day.</description>
+      <pubDate>Wed, 09 Dec 2026 05:01:16 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-08-ohio-sb61</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-ohio-sb61.mp3" length="17341276" type="audio/mpeg"/>
+      <itunes:duration>00:36:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-ohio-sb61.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Texas $7.5B Border Reimbursement Outlook</title>
+      <description>Three analysts see 28 to 55 percent odds that Texas receives its full 7.5 billion dollar federal border reimbursement by the end of 2027. The market resolves on five specific deadlines through January 2028 and requires actual receipt of the entire amount plus qualifying confirmation.</description>
+      <pubDate>Wed, 09 Dec 2026 05:01:16 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-08-tx-border-pay</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-tx-border-pay.mp3" length="22433221" type="audio/mpeg"/>
+      <itunes:duration>00:46:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-tx-border-pay.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>TIME Person of the Year 2026 Outlook</title>
       <description>Three models see high confidence in a December 10 release and no shortlist for TIME's 2026 Person of the Year, with the midterms as the lead theme and James Talarico the top strike. The Polymarket Woman markets require a woman named as an honoree, and Kalshi has closed its TIME markets early on announcement morning in past years.</description>
       <pubDate>Wed, 09 Dec 2026 04:25:35 GMT</pubDate>
