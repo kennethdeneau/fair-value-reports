@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>TIME Person of the Year 2026 Outlook</title>
+      <description>Three models see high confidence in a December 10 release and no shortlist for TIME's 2026 Person of the Year, with the midterms as the lead theme and James Talarico the top strike. The Polymarket Woman markets require a woman named as an honoree, and Kalshi has closed its TIME markets early on announcement morning in past years.</description>
+      <pubDate>Wed, 09 Dec 2026 04:25:35 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-08-time-poty</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-time-poty.mp3" length="37579099" type="audio/mpeg"/>
+      <itunes:duration>01:18:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-time-poty.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Cissie Lynch Confirmation Outlook</title>
       <description>The market asks if the Senate will confirm Cissie Lynch as Ambassador at Large for International Religious Freedom before January 1 2027 (KXCISSIECONF-27JAN01). Two models see very high odds while the third is more cautious on calendar slip and withdrawal risks with fact-check support for the upper end.</description>
       <pubDate>Wed, 09 Dec 2026 01:39:21 GMT</pubDate>
