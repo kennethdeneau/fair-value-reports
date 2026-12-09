@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>EU-Indonesia Trade Deal Start Date Outlook</title>
+      <description>When will the EU-Indonesia trade deal take effect? Finals for before Feb 1, Apr 1 and Oct 1, 2027: ChatGPT 81 / 96 / 98.5, Claude 73 / 94 / 98, Grok 71 / 90 / 96; averages 75.0 / 93.3 / 97.5. The fact-check confirms the earlier-date clause and the Feb 1 = No reading, but finds no source for a Dec 14 committee consent vote, and the Dec 17 plenary vote is not itemized on the draft agenda.</description>
+      <pubDate>Wed, 09 Dec 2026 12:52:57 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-eu-indonesia-cepa</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-eu-indonesia-cepa.mp3" length="20234931" type="audio/mpeg"/>
+      <itunes:duration>00:42:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-eu-indonesia-cepa.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Armenia Constitutional Referendum Outlook</title>
+      <description>Will Armenia hold a national referendum on a new or amended constitution before Jan 1, 2028? Finals: ChatGPT 20 (13-29), Claude 13 (9-20), Grok 24 (16-34); average 19.0. The fact-check confirms the seat math (64 of 105), the 50-to-65-day calendar and the 15-day court review, corrects the resignation-offer date to Nov 18, and finds nothing that moves a number.</description>
+      <pubDate>Wed, 09 Dec 2026 12:52:57 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-armenia-const-ref</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-armenia-const-ref.mp3" length="18950895" type="audio/mpeg"/>
+      <itunes:duration>00:39:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-armenia-const-ref.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>USTR Brazil Section 301 Final Action Outlook</title>
       <description>Will USTR finalize either of its November 2026 Brazil Section 301 tariff proposals (10% on finished aircraft, or new specific duties on out-of-quota sugar) before Apr 1, 2027? Finals: ChatGPT 66 (55-77), Claude 65 (55-74), Grok 65 (55-75); average 65.3. The fact-check confirms no final action yet and finds the reported Nov 30 / Dec 7 ministerial meeting not supported as new.</description>
       <pubDate>Wed, 09 Dec 2026 05:26:47 GMT</pubDate>
