@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Indonesia Regional Officials Term Extension</title>
+      <description>Three models assess the chance that Indonesia enacts a law, before January 1, 2028, extending the terms of both regional legislators and regional heads elected in 2024 to 2031 or later (KXIDTERMEXT-28JAN01). Their final fair values are 20, 12 and 24 percent, an average of 18.7. The episode includes a hand-written fact-check.</description>
+      <pubDate>Wed, 09 Dec 2026 16:57:23 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-indonesia-term-ext</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-indonesia-term-ext.mp3" length="18717384" type="audio/mpeg"/>
+      <itunes:duration>00:38:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-indonesia-term-ext.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Indonesia Revised Elections Law</title>
       <description>Three models assess the chance that Indonesia enacts a revised elections law before April 1, 2027, July 1, 2027 and January 1, 2028 (KXIDELECTLAW-28JAN01). Their final fair values average 6.0, 28.7 and 73.7 percent. The episode includes a hand-written fact-check.</description>
       <pubDate>Wed, 09 Dec 2026 16:36:28 GMT</pubDate>
