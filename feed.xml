@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>USTR Brazil Section 301 Final Action Outlook</title>
+      <description>Will USTR finalize either of its November 2026 Brazil Section 301 tariff proposals (10% on finished aircraft, or new specific duties on out-of-quota sugar) before Apr 1, 2027? Finals: ChatGPT 66 (55-77), Claude 65 (55-74), Grok 65 (55-75); average 65.3. The fact-check confirms no final action yet and finds the reported Nov 30 / Dec 7 ministerial meeting not supported as new.</description>
+      <pubDate>Wed, 09 Dec 2026 05:26:47 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-08-ustr-brazil</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-ustr-brazil.mp3" length="21293142" type="audio/mpeg"/>
+      <itunes:duration>00:44:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-08-ustr-brazil.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Hong Kong Chief Executive Candidate Count Outlook</title>
+      <description>Will Hong Kong's 2027 chief executive race have at least 2 validly nominated candidates in its first nomination period? Finals: ChatGPT 11 (5-18), Claude 8 (4-13), Grok 10 (5-16); average 9.7. The fact-check supports the statutory Mar 28, 2027 polling day and finds Lee has not declared; Macau's chief executive races were single-candidate from 2004, not 1999.</description>
+      <pubDate>Wed, 09 Dec 2026 05:26:47 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-hk-ce-candcount</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-ce-candcount.mp3" length="17908069" type="audio/mpeg"/>
+      <itunes:duration>00:37:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-ce-candcount.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Trump Next Mass Pardon Outlook</title>
       <description>The next mass pardon market resolves yes on each strike if Trump issues clemency to at least 50 people in one coordinated action before that deadline. Analysts see low odds near term after the recent batch but rising sharply by late 2028 with a strong end-of-term backstop.</description>
       <pubDate>Wed, 09 Dec 2026 05:06:29 GMT</pubDate>
