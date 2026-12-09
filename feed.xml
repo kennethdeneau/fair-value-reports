@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Hong Kong Same-Sex Partner Measures</title>
+      <description>Three models assess the chance that Hong Kong will announce a new administrative protection for same-sex partners before July 1, 2027 (KXHKSAMESEX-26DEC-27JUL01). Their final fair values are 14, 11 and 15 percent, an average of 13.3. The episode includes a hand-written fact-check.</description>
+      <pubDate>Wed, 09 Dec 2026 15:40:01 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-hk-same-sex</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-same-sex.mp3" length="19824594" type="audio/mpeg"/>
+      <itunes:duration>00:41:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-same-sex.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Hong Kong Housing Secretary Appointment</title>
       <description>Three models see low-to-mid teens odds that Hong Kong appoints a new housing secretary before April 1, 2027 (KXHKHOUSINGSEC-27APR). Their final fair values are 16, 12 and 14 percent, an average of 14. The episode includes a hand-written fact-check.</description>
       <pubDate>Wed, 09 Dec 2026 15:08:01 GMT</pubDate>
