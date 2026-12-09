@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brazil Senate Vote on Barroso's Supreme Court Successor</title>
+      <description>Three models put the chance that Brazil's Senate confirms a successor to Justice Barroso before July 1 2027 at 53, 51 and 53 percent, an average of 52.3. The crux is whether Lula sends a nomination in time. The episode includes a hand-written fact-check.</description>
+      <pubDate>Wed, 09 Dec 2026 14:38:03 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-brazil-stf-confirm</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-brazil-stf-confirm.mp3" length="22249116" type="audio/mpeg"/>
+      <itunes:duration>00:46:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-brazil-stf-confirm.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Turkey's CHP National Congress Before July 2027</title>
+      <description>All three models land on 78 percent that the Republican People's Party holds a national congress before July 1 2027, after the Court of Cassation dismissed the appeal on procedure on December 9. The episode includes a hand-written fact-check and notes that the models share the same Turkish sourcing.</description>
+      <pubDate>Wed, 09 Dec 2026 14:38:03 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-chp-congress</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-chp-congress.mp3" length="16016513" type="audio/mpeg"/>
+      <itunes:duration>00:33:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-chp-congress.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Nuri Aslan Out as Istanbul Mayor</title>
       <description>Will Nuri Aslan, the acting mayor of Istanbul, be out before January 1 2027, July 1 2027 or January 1 2028? The three models see about one percent for 2026, the high twenties by mid-2027 and the mid-forties by the end of 2027, mostly through an assembly vote once the conviction of Ekrem Imamoglu becomes final.</description>
       <pubDate>Wed, 09 Dec 2026 14:09:06 GMT</pubDate>
