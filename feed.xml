@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Nuri Aslan Out as Istanbul Mayor</title>
+      <description>Will Nuri Aslan, the acting mayor of Istanbul, be out before January 1 2027, July 1 2027 or January 1 2028? The three models see about one percent for 2026, the high twenties by mid-2027 and the mid-forties by the end of 2027, mostly through an assembly vote once the conviction of Ekrem Imamoglu becomes final.</description>
+      <pubDate>Wed, 09 Dec 2026 14:09:06 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-aslan-istanbul-out</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-aslan-istanbul-out.mp3" length="23258870" type="audio/mpeg"/>
+      <itunes:duration>00:48:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-aslan-istanbul-out.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Uncontested Liberal Democratic Party Leadership Election</title>
+      <description>Will Japan's Liberal Democratic Party choose its president in the 2027 regular election without a vote? The three models put Yes between 33 and 53 percent, and whether Yoshimasa Hayashi files against Sanae Takaichi is the main disagreement.</description>
+      <pubDate>Wed, 09 Dec 2026 14:09:06 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-ldp-uncontested</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-ldp-uncontested.mp3" length="18571715" type="audio/mpeg"/>
+      <itunes:duration>00:38:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-ldp-uncontested.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Armenia EU Membership Application Outlook</title>
       <description>Will Armenia formally apply to join the EU before 2028? Finals: ChatGPT 34 (23-48), Claude 17 (11-25), Grok 35 (22-48); average 28.7. The fact-check confirms the Nov 3-5 hedges, the Dec 6 Kremlin wait and the Dec 8 Papoyan interview (ChatGPT's date is right), and finds no source for a Moscow understanding barring an application. The blind summary's decision odds (Claude 27, Grok 42, ChatGPT 52) are not swapped.</description>
       <pubDate>Wed, 09 Dec 2026 13:27:17 GMT</pubDate>
