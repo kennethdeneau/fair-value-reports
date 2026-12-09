@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Indonesia Revised Elections Law</title>
+      <description>Three models assess the chance that Indonesia enacts a revised elections law before April 1, 2027, July 1, 2027 and January 1, 2028 (KXIDELECTLAW-28JAN01). Their final fair values average 6.0, 28.7 and 73.7 percent. The episode includes a hand-written fact-check.</description>
+      <pubDate>Wed, 09 Dec 2026 16:36:28 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-indonesia-elect-law</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-indonesia-elect-law.mp3" length="20829177" type="audio/mpeg"/>
+      <itunes:duration>00:43:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-indonesia-elect-law.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>John Lee Re-election Announcement Before Feb 16, 2027</title>
       <description>Three models assess the chance that Hong Kong Chief Executive John Lee publicly announces a run for a second term before February 16, 2027 (KXHKLEERUN-27-27FEB16). Their final fair values are 38, 35 and 40 percent, an average of 37.7. The episode includes a hand-written fact-check.</description>
       <pubDate>Wed, 09 Dec 2026 16:21:41 GMT</pubDate>
