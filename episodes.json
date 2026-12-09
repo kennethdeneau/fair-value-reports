@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-09-hk-lee-run",
+  "title": "John Lee Re-election Announcement Before Feb 16, 2027",
+  "description": "Three models assess the chance that Hong Kong Chief Executive John Lee publicly announces a run for a second term before February 16, 2027 (KXHKLEERUN-27-27FEB16). Their final fair values are 38, 35 and 40 percent, an average of 37.7. The episode includes a hand-written fact-check.",
+  "path": "episodes/fvr-2026-12-09-hk-lee-run.mp3",
+  "length": 18302259,
+  "duration": "00:38:05",
+  "seconds": 2285,
+  "pubDate": "Wed, 09 Dec 2026 16:21:41 GMT",
+  "published_utc": "2026-12-09T16:21:41.275249+00:00",
+  "chapters": "episodes/fvr-2026-12-09-hk-lee-run.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-09-hk-same-sex",
   "title": "Hong Kong Same-Sex Partner Measures",
   "description": "Three models assess the chance that Hong Kong will announce a new administrative protection for same-sex partners before July 1, 2027 (KXHKSAMESEX-26DEC-27JUL01). Their final fair values are 14, 11 and 15 percent, an average of 13.3. The episode includes a hand-written fact-check.",

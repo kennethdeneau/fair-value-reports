@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>John Lee Re-election Announcement Before Feb 16, 2027</title>
+      <description>Three models assess the chance that Hong Kong Chief Executive John Lee publicly announces a run for a second term before February 16, 2027 (KXHKLEERUN-27-27FEB16). Their final fair values are 38, 35 and 40 percent, an average of 37.7. The episode includes a hand-written fact-check.</description>
+      <pubDate>Wed, 09 Dec 2026 16:21:41 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-hk-lee-run</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-lee-run.mp3" length="18302259" type="audio/mpeg"/>
+      <itunes:duration>00:38:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-hk-lee-run.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Hong Kong Same-Sex Partner Measures</title>
       <description>Three models assess the chance that Hong Kong will announce a new administrative protection for same-sex partners before July 1, 2027 (KXHKSAMESEX-26DEC-27JUL01). Their final fair values are 14, 11 and 15 percent, an average of 13.3. The episode includes a hand-written fact-check.</description>
       <pubDate>Wed, 09 Dec 2026 15:40:01 GMT</pubDate>
