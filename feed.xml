@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Armenia EU Membership Application Outlook</title>
+      <description>Will Armenia formally apply to join the EU before 2028? Finals: ChatGPT 34 (23-48), Claude 17 (11-25), Grok 35 (22-48); average 28.7. The fact-check confirms the Nov 3-5 hedges, the Dec 6 Kremlin wait and the Dec 8 Papoyan interview (ChatGPT's date is right), and finds no source for a Moscow understanding barring an application. The blind summary's decision odds (Claude 27, Grok 42, ChatGPT 52) are not swapped.</description>
+      <pubDate>Wed, 09 Dec 2026 13:27:17 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-armenia-eu-apply</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-armenia-eu-apply.mp3" length="20357548" type="audio/mpeg"/>
+      <itunes:duration>00:42:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-armenia-eu-apply.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Armenia-Turkey Diplomatic Relations Outlook</title>
+      <description>Will Armenia and Turkey establish diplomatic relations before 2028? Finals: ChatGPT 18 (9-29), Claude 14 (8-21), Grok 20 (11-32); average 17.3. The fact-check confirms Turkey's border condition, Aliyev's simultaneity remark and the 64-of-105 parliamentary block; Grok's own inputs give about 17.3 before an unexplained 2.7-point uplift; and a Pashinyan remark that the peace deal could be signed in 2027-2028 appears in none of the finals.</description>
+      <pubDate>Wed, 09 Dec 2026 13:27:17 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-armenia-turkey-rel</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-armenia-turkey-rel.mp3" length="21877597" type="audio/mpeg"/>
+      <itunes:duration>00:45:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-armenia-turkey-rel.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>EU-Indonesia Trade Deal Start Date Outlook</title>
       <description>When will the EU-Indonesia trade deal take effect? Finals for before Feb 1, Apr 1 and Oct 1, 2027: ChatGPT 81 / 96 / 98.5, Claude 73 / 94 / 98, Grok 71 / 90 / 96; averages 75.0 / 93.3 / 97.5. The fact-check confirms the earlier-date clause and the Feb 1 = No reading, but finds no source for a Dec 14 committee consent vote, and the Dec 17 plenary vote is not itemized on the draft agenda.</description>
       <pubDate>Wed, 09 Dec 2026 12:52:57 GMT</pubDate>
