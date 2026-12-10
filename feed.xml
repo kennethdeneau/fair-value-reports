@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brazil Senate Vote on Ending Presidential Reelection</title>
+      <description>Spoken fair-value report on whether Brazil's Senate will finish passing the constitutional amendment that ends consecutive presidential reelection before July 1, 2027 or before January 1, 2028 (KXBRAZILREELECT). Three models' final probabilities, where they disagree, and a primary-source fact check of the claims they relied on.</description>
+      <pubDate>Thu, 10 Dec 2026 16:27:08 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-10-brazil-reelection-pec</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-brazil-reelection-pec.mp3" length="22223167" type="audio/mpeg"/>
+      <itunes:duration>00:46:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-brazil-reelection-pec.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Brazil Fiscal Adjustment Constitutional Amendment</title>
       <description>Three models assess the chance that Brazil promulgates its fiscal adjustment constitutional amendment, PEC 26/2026, before April 1, 2027 and before July 1, 2027 (KXBRFISCALPEC-27JUL01). Their final fair values are 75, 77 and 70 percent for April, an average of 74.0, and 82, 82 and 80 percent for July, an average of 81.3. The Senate merits vote is set for December 10 at 10:00 Brasilia. The episode includes a hand-written fact-check.</description>
       <pubDate>Thu, 10 Dec 2026 07:51:35 GMT</pubDate>
