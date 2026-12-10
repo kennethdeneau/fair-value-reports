@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-10-congress-stock-ban",
+  "title": "Congressional Stock Trading Ban by End of Twenty Twenty Six",
+  "description": "Will a bill banning congressional stock trading become law by December 31, 2026 (KXTRDBAN-25DEC31)? The models see only low single-digit chances with the Senate as the main obstacle.",
+  "path": "episodes/fvr-2026-12-10-congress-stock-ban.mp3",
+  "length": 18820030,
+  "duration": "00:39:10",
+  "seconds": 2350,
+  "pubDate": "Thu, 10 Dec 2026 16:34:45 GMT",
+  "published_utc": "2026-12-10T16:34:45.129229+00:00",
+  "chapters": "episodes/fvr-2026-12-10-congress-stock-ban.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-10-brazil-reelection-pec",
   "title": "Brazil Senate Vote on Ending Presidential Reelection",
   "description": "Spoken fair-value report on whether Brazil's Senate will finish passing the constitutional amendment that ends consecutive presidential reelection before July 1, 2027 or before January 1, 2028 (KXBRAZILREELECT). Three models' final probabilities, where they disagree, and a primary-source fact check of the claims they relied on.",

@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Congressional Stock Trading Ban by End of Twenty Twenty Six</title>
+      <description>Will a bill banning congressional stock trading become law by December 31, 2026 (KXTRDBAN-25DEC31)? The models see only low single-digit chances with the Senate as the main obstacle.</description>
+      <pubDate>Thu, 10 Dec 2026 16:34:45 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-10-congress-stock-ban</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-congress-stock-ban.mp3" length="18820030" type="audio/mpeg"/>
+      <itunes:duration>00:39:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-congress-stock-ban.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Brazil Senate Vote on Ending Presidential Reelection</title>
       <description>Spoken fair-value report on whether Brazil's Senate will finish passing the constitutional amendment that ends consecutive presidential reelection before July 1, 2027 or before January 1, 2028 (KXBRAZILREELECT). Three models' final probabilities, where they disagree, and a primary-source fact check of the claims they relied on.</description>
       <pubDate>Thu, 10 Dec 2026 16:27:08 GMT</pubDate>
