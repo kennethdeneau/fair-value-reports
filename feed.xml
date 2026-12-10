@@ -20,12 +20,12 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Congressional Stock Trading Ban by End of Twenty Twenty Six</title>
+      <title>Congressional Stock Trading Ban Outlook</title>
       <description>Will a bill banning congressional stock trading become law by December 31, 2026 (KXTRDBAN-25DEC31)? The models see only low single-digit chances with the Senate as the main obstacle.</description>
-      <pubDate>Thu, 10 Dec 2026 16:34:45 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:40:50 GMT</pubDate>
       <guid isPermaLink="false">fvr-2026-12-10-congress-stock-ban</guid>
-      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-congress-stock-ban.mp3" length="18820030" type="audio/mpeg"/>
-      <itunes:duration>00:39:10</itunes:duration>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-congress-stock-ban.mp3" length="20985245" type="audio/mpeg"/>
+      <itunes:duration>00:43:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-10-congress-stock-ban.chapters.json" type="application/json+chapters"/>
     </item>
