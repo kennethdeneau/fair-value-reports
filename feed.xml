@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brazil Fiscal Adjustment Constitutional Amendment</title>
+      <description>Three models assess the chance that Brazil promulgates its fiscal adjustment constitutional amendment, PEC 26/2026, before April 1, 2027 and before July 1, 2027 (KXBRFISCALPEC-27JUL01). Their final fair values are 75, 77 and 70 percent for April, an average of 74.0, and 82, 82 and 80 percent for July, an average of 81.3. The Senate merits vote is set for December 10 at 10:00 Brasilia. The episode includes a hand-written fact-check.</description>
+      <pubDate>Thu, 10 Dec 2026 07:51:35 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-09-brazil-fiscal-pec</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-brazil-fiscal-pec.mp3" length="21672534" type="audio/mpeg"/>
+      <itunes:duration>00:45:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-09-brazil-fiscal-pec.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Indonesia Regional Officials Term Extension</title>
       <description>Three models assess the chance that Indonesia enacts a law, before January 1, 2028, extending the terms of both regional legislators and regional heads elected in 2024 to 2031 or later (KXIDTERMEXT-28JAN01). Their final fair values are 20, 12 and 24 percent, an average of 18.7. The episode includes a hand-written fact-check.</description>
       <pubDate>Wed, 09 Dec 2026 16:57:23 GMT</pubDate>
