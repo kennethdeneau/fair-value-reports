@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Armenia's Constitutional Referendum and EU Application</title>
+      <description>Will Armenia hold a constitutional referendum in 2027 (KXARMENIACONSTREF-28JAN01), and will it formally apply to join the EU before 2028 (KXARMEUAPPLY-28JAN01-ARM)? Two linked questions researched together from one tree: how the situation arose, the institutions and referendum rules, the decision makers and their incentives, where the models disagree, and a primary-source fact check.</description>
+      <pubDate>Fri, 11 Dec 2026 21:00:14 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-11-armenia-referendum-eu-application</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-11-armenia-referendum-eu-application.mp3" length="22500118" type="audio/mpeg"/>
+      <itunes:duration>00:46:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-11-armenia-referendum-eu-application.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Prospects for Permanent Daylight Saving Time</title>
       <description>Will legislation establishing permanent Daylight Saving Time become law before January 1, 2027 (KXDST-27JAN01)? Three models see only a small chance, with the Senate the main obstacle, plus a primary-source fact check.</description>
       <pubDate>Fri, 11 Dec 2026 19:05:24 GMT</pubDate>
