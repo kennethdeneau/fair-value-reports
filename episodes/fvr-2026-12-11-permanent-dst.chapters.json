@@ -1,0 +1,37 @@
+{
+ "version": "1.2",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro and market question"
+  },
+  {
+   "startTime": 29.16,
+   "title": "Blind summary"
+  },
+  {
+   "startTime": 198.48,
+   "title": "Fair values"
+  },
+  {
+   "startTime": 232.44,
+   "title": "Disagreements"
+  },
+  {
+   "startTime": 297.768,
+   "title": "Fact-check"
+  },
+  {
+   "startTime": 589.656,
+   "title": "ChatGPT final analysis"
+  },
+  {
+   "startTime": 1462.44,
+   "title": "Claude final analysis"
+  },
+  {
+   "startTime": 1721.688,
+   "title": "Grok final analysis"
+  }
+ ]
+}

@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-11-permanent-dst",
+  "title": "Prospects for Permanent Daylight Saving Time",
+  "description": "Will legislation establishing permanent Daylight Saving Time become law before January 1, 2027 (KXDST-27JAN01)? Three models see only a small chance, with the Senate the main obstacle, plus a primary-source fact check.",
+  "path": "episodes/fvr-2026-12-11-permanent-dst.mp3",
+  "length": 16721086,
+  "duration": "00:34:48",
+  "seconds": 2088,
+  "pubDate": "Fri, 11 Dec 2026 19:05:24 GMT",
+  "published_utc": "2026-12-11T19:05:24.463958+00:00",
+  "chapters": "episodes/fvr-2026-12-11-permanent-dst.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-10-congress-stock-ban",
   "title": "Congressional Stock Trading Ban Outlook",
   "description": "Will a bill banning congressional stock trading become law by December 31, 2026 (KXTRDBAN-25DEC31)? The models see only low single-digit chances with the Senate as the main obstacle.",
