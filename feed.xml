@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>New York's Data Center Moratorium Bill on Hochul's Desk</title>
+      <description>Will any state enact a data center moratorium by December 31, 2026 (Polymarket International, Polymarket US, and Kalshi KXDCMORATORIUMLAW-27JAN01), and will Hochul sign the data center moratorium bill in 2026? The post-delivery rerun after New York's bill reached the governor: how it arose, the governor's clock, chapter amendments explained, the decision makers and their incentives, where the models disagree, and a primary-source fact check.</description>
+      <pubDate>Sat, 12 Dec 2026 14:29:18 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-12-ny-dc-moratorium-post-delivery</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-12-ny-dc-moratorium-post-delivery.mp3" length="19845740" type="audio/mpeg"/>
+      <itunes:duration>00:41:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-12-ny-dc-moratorium-post-delivery.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Armenia's Constitutional Referendum and EU Application</title>
       <description>Will Armenia hold a constitutional referendum in 2027 (KXARMENIACONSTREF-28JAN01), and will it formally apply to join the EU before 2028 (KXARMEUAPPLY-28JAN01-ARM)? Two linked questions researched together from one tree: how the situation arose, the institutions and referendum rules, the decision makers and their incentives, where the models disagree, and a primary-source fact check.</description>
       <pubDate>Fri, 11 Dec 2026 21:00:14 GMT</pubDate>
