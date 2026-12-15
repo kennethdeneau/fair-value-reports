@@ -1,5 +1,65 @@
 [
  {
+  "guid": "fvr-2026-12-14-ai-commerce-block",
+  "title": "A Brake Pedal for AI: Will Congress Authorize Commerce to Block Frontier Model Launches?",
+  "description": "Senators Banks and Kim introduced a bill on December 14, 2026, giving the Commerce Department temporary cease-and-desist authority over frontier artificial intelligence models on national-security grounds. This episode, recorded Tuesday, December fifteenth, explains the legislative process from first principles, how the situation arose, the decision makers and their incentives, the key hurdles, where the analysts disagree, and what signals could change the outlook, with all outcomes after this recording unknown.",
+  "path": "episodes/fvr-2026-12-14-ai-commerce-block.mp3",
+  "length": 8516158,
+  "duration": "00:17:43",
+  "seconds": 1063,
+  "pubDate": "Tue, 15 Dec 2026 23:14:08 GMT",
+  "published_utc": "2026-12-15T23:14:08.733711+00:00",
+  "chapters": "episodes/fvr-2026-12-14-ai-commerce-block.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-14-filibuster-weakened",
+  "title": "Sixty Is a Stubborn Number: Will the Senate Weaken Its Filibuster?",
+  "description": "A Kalshi market asks whether the Senate will lower its 60-vote cloture threshold before six deadlines from January 2027 to July 2028. This episode explains how the filibuster works, why the question is live now, who holds the keys, and where the three models see the biggest uncertainties.",
+  "path": "episodes/fvr-2026-12-14-filibuster-weakened.mp3",
+  "length": 6753159,
+  "duration": "00:14:03",
+  "seconds": 843,
+  "pubDate": "Tue, 15 Dec 2026 23:14:08 GMT",
+  "published_utc": "2026-12-15T23:14:08.733711+00:00",
+  "chapters": "episodes/fvr-2026-12-14-filibuster-weakened.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-14-hk-ai-tax-deduct",
+  "title": "A Tax Break in Search of a Sponsor: Will Hong Kong Announce Enhanced Tax Deductions for Artificial Intelligence?",
+  "description": "Hong Kong is pushing artificial intelligence adoption but has repeatedly chosen grants over tax incentives. This market asks whether the government will announce enhanced tax deductions for AI before 2028 (KXHKAIDEDUCT-28JAN01).",
+  "path": "episodes/fvr-2026-12-14-hk-ai-tax-deduct.mp3",
+  "length": 8316495,
+  "duration": "00:17:18",
+  "seconds": 1038,
+  "pubDate": "Tue, 15 Dec 2026 23:14:08 GMT",
+  "published_utc": "2026-12-15T23:14:08.733711+00:00",
+  "chapters": "episodes/fvr-2026-12-14-hk-ai-tax-deduct.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-14-hk-ride-lottery",
+  "title": "Luck of the Draw: Will Hong Kong's Ride-Hailing Permits Face a Lottery?",
+  "description": "Recorded Tuesday December fifteenth this episode explores the Hong Kong Transport Department's delayed plan to cap ride-hailing vehicle permits at 10,000 and allocate them by lottery if demand exceeds the limit. It examines the bureaucracy, the decision makers, their incentives and the key hurdles that will determine when, if ever, the lottery actually occurs.",
+  "path": "episodes/fvr-2026-12-14-hk-ride-lottery.mp3",
+  "length": 7509055,
+  "duration": "00:15:37",
+  "seconds": 937,
+  "pubDate": "Tue, 15 Dec 2026 23:14:08 GMT",
+  "published_utc": "2026-12-15T23:14:08.733711+00:00",
+  "chapters": "episodes/fvr-2026-12-14-hk-ride-lottery.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-14-ai-preapproval",
+  "title": "A Gate Without a Key: Will Washington Require Pre-Approval for Advanced AI Releases?",
+  "description": "Recorded Tuesday, December fifteenth, this episode examines whether the United States will enact a binding federal default-deny approval requirement for advanced artificial-intelligence models before 2028. It draws on the latest bills, reporting on executive discussions, congressional shifts, and industry positions to explain the decision makers, incentives, and hurdles.",
+  "path": "episodes/fvr-2026-12-14-ai-preapproval.mp3",
+  "length": 8849031,
+  "duration": "00:18:25",
+  "seconds": 1105,
+  "pubDate": "Tue, 15 Dec 2026 23:14:08 GMT",
+  "published_utc": "2026-12-15T23:14:08.733711+00:00",
+  "chapters": "episodes/fvr-2026-12-14-ai-preapproval.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-14-jeffries-votes",
   "title": "Unity on the Floor: How Many Will Back Hakeem Jeffries on the First Speaker Ballot?",
   "description": "With Democrats holding 260 seats after their midterm gains, a Kalshi ladder market is open on exactly how many votes Hakeem Jeffries will receive on the first Speaker roll call. This episode explains the election mechanics, the December concessions that folded an organized progressive revolt, the handful of remaining holdouts and attendance risks, where the three models differ, and the signals that could still shift the picture. (recorded Tuesday, December fifteenth; outcomes after this recording are not known)",
@@ -48,30 +108,6 @@
   "chapters": "episodes/fvr-2026-12-14-hk-salaries-rebate.chapters.json"
  },
  {
-  "guid": "fvr-2026-12-14-hk-ai-tax-deduct",
-  "title": "A Tax Break in Search of a Sponsor: Will Hong Kong Announce Enhanced Tax Deductions for Artificial Intelligence?",
-  "description": "Hong Kong is pushing artificial intelligence adoption but has repeatedly chosen grants over tax incentives. This market asks whether the government will announce enhanced tax deductions for AI before 2028 (KXHKAIDEDUCT-28JAN01).",
-  "path": "episodes/fvr-2026-12-14-hk-ai-tax-deduct.mp3",
-  "length": 8313612,
-  "duration": "00:17:18",
-  "seconds": 1038,
-  "pubDate": "Tue, 15 Dec 2026 22:58:41 GMT",
-  "published_utc": "2026-12-15T22:58:41.917185+00:00",
-  "chapters": "episodes/fvr-2026-12-14-hk-ai-tax-deduct.chapters.json"
- },
- {
-  "guid": "fvr-2026-12-14-hk-ride-lottery",
-  "title": "Luck of the Draw: Will Hong Kong's Ride-Hailing Permits Face a Lottery?",
-  "description": "Recorded Tuesday December fifteenth this episode explores the Hong Kong Transport Department's delayed plan to cap ride-hailing vehicle permits at 10,000 and allocate them by lottery if demand exceeds the limit. It examines the bureaucracy, the decision makers, their incentives and the key hurdles that will determine when, if ever, the lottery actually occurs.",
-  "path": "episodes/fvr-2026-12-14-hk-ride-lottery.mp3",
-  "length": 7603614,
-  "duration": "00:15:49",
-  "seconds": 949,
-  "pubDate": "Tue, 15 Dec 2026 22:58:09 GMT",
-  "published_utc": "2026-12-15T22:58:09.607161+00:00",
-  "chapters": "episodes/fvr-2026-12-14-hk-ride-lottery.chapters.json"
- },
- {
   "guid": "fvr-2026-12-14-trump-deal-countries",
   "title": "Handshakes and Fine Print: Which Countries Will Trump Announce Trade Deals With?",
   "description": "Which of twenty-four countries will President Trump personally announce a new trade deal with before the end of twenty twenty-seven (Kalshi KXTRUMPDEALCOUNTRIES-28)? A first-time listener's guide: how Trump's reciprocal trade deals actually work, what counts as a deal under the market's rules, why the India and Vietnam signings at the Miami G twenty may or may not count, the Section three oh one tariff calendar that pushes partners to the table, the countries in play and their incentives, base rates of deal cadence, the three models' fair values by tier and where they disagree, with a primary-source fact-check folded in. Recorded Monday night, December fourteenth; fair values and disagreements updated Tuesday, December fifteenth, with Grok's complete round-five numbers.",
@@ -82,42 +118,6 @@
   "pubDate": "Tue, 15 Dec 2026 22:57:57 GMT",
   "published_utc": "2026-12-15T22:57:57.099354+00:00",
   "chapters": "episodes/fvr-2026-12-14-trump-deal-countries.chapters.json"
- },
- {
-  "guid": "fvr-2026-12-14-ai-commerce-block",
-  "title": "A Brake Pedal for AI: Will Congress Authorize Commerce to Block Frontier Model Launches?",
-  "description": "Senators Banks and Kim introduced a bill on December 14, 2026, giving the Commerce Department temporary cease-and-desist authority over frontier artificial intelligence models on national-security grounds. This episode, recorded Tuesday, December fifteenth, explains the legislative process from first principles, how the situation arose, the decision makers and their incentives, the key hurdles, where the analysts disagree, and what signals could change the outlook, with all outcomes after this recording unknown.",
-  "path": "episodes/fvr-2026-12-14-ai-commerce-block.mp3",
-  "length": 8588038,
-  "duration": "00:17:52",
-  "seconds": 1072,
-  "pubDate": "Tue, 15 Dec 2026 22:57:22 GMT",
-  "published_utc": "2026-12-15T22:57:22.882600+00:00",
-  "chapters": "episodes/fvr-2026-12-14-ai-commerce-block.chapters.json"
- },
- {
-  "guid": "fvr-2026-12-14-filibuster-weakened",
-  "title": "Sixty Is a Stubborn Number: Will the Senate Weaken Its Filibuster?",
-  "description": "A Kalshi market asks whether the Senate will lower its 60-vote cloture threshold before six deadlines from January 2027 to July 2028. This episode explains how the filibuster works, why the question is live now, who holds the keys, and where the three models see the biggest uncertainties.",
-  "path": "episodes/fvr-2026-12-14-filibuster-weakened.mp3",
-  "length": 6765844,
-  "duration": "00:14:05",
-  "seconds": 845,
-  "pubDate": "Tue, 15 Dec 2026 22:56:54 GMT",
-  "published_utc": "2026-12-15T22:56:54.628362+00:00",
-  "chapters": "episodes/fvr-2026-12-14-filibuster-weakened.chapters.json"
- },
- {
-  "guid": "fvr-2026-12-14-ai-preapproval",
-  "title": "A Gate Without a Key: Will Washington Require Pre-Approval for Advanced AI Releases?",
-  "description": "Recorded Tuesday, December fifteenth, this episode examines whether the United States will enact a binding federal default-deny approval requirement for advanced artificial-intelligence models before 2028. It draws on the latest bills, reporting on executive discussions, congressional shifts, and industry positions to explain the decision makers, incentives, and hurdles.",
-  "path": "episodes/fvr-2026-12-14-ai-preapproval.mp3",
-  "length": 8833656,
-  "duration": "00:18:23",
-  "seconds": 1103,
-  "pubDate": "Tue, 15 Dec 2026 22:53:45 GMT",
-  "published_utc": "2026-12-15T22:53:45.928023+00:00",
-  "chapters": "episodes/fvr-2026-12-14-ai-preapproval.chapters.json"
  },
  {
   "guid": "fvr-2026-12-14-g20-new-member",
