@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Little Something for the Taxpayer: Will Hong Kong Raise Its Salaries Tax Rebate Cap?</title>
+      <description>Hong Kong's finance chief is drafting the February 2027 budget with improving but borrowed public finances and a history of one-off tax sweeteners. This episode explains the decision process, the incentives facing Paul Chan and the outgoing administration, and why the three models see a higher rebate cap as a real but minority possibility. (KXHKSALARIESTAX-28JAN01)</description>
+      <pubDate>Tue, 15 Dec 2026 23:00:59 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-hk-salaries-rebate</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-hk-salaries-rebate.mp3" length="7447761" type="audio/mpeg"/>
+      <itunes:duration>00:15:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-hk-salaries-rebate.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>A Tax Break in Search of a Sponsor: Will Hong Kong Announce Enhanced Tax Deductions for Artificial Intelligence?</title>
       <description>Hong Kong is pushing artificial intelligence adoption but has repeatedly chosen grants over tax incentives. This market asks whether the government will announce enhanced tax deductions for AI before 2028 (KXHKAIDEDUCT-28JAN01).</description>
       <pubDate>Tue, 15 Dec 2026 22:58:41 GMT</pubDate>
