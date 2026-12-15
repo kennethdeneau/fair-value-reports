@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Handshakes and Fine Print: Which Countries Will Trump Announce Trade Deals With?</title>
+      <description>Which of twenty-four countries will President Trump personally announce a new trade deal with before the end of twenty twenty-seven (Kalshi KXTRUMPDEALCOUNTRIES-28)? A first-time listener's guide: how Trump's reciprocal trade deals actually work, what counts as a deal under the market's rules, why the India and Vietnam signings at the Miami G twenty may or may not count, the Section three oh one tariff calendar that pushes partners to the table, the countries in play and their incentives, base rates of deal cadence, the three models' fair values by tier and where they disagree, with a primary-source fact-check folded in. Recorded Monday night, December fourteenth; fair values and disagreements updated Tuesday, December fifteenth, with Grok's complete round-five numbers.</description>
+      <pubDate>Tue, 15 Dec 2026 22:57:57 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-trump-deal-countries</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-trump-deal-countries.mp3" length="11560516" type="audio/mpeg"/>
+      <itunes:duration>00:24:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-trump-deal-countries.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>A Brake Pedal for AI: Will Congress Authorize Commerce to Block Frontier Model Launches?</title>
       <description>Senators Banks and Kim introduced a bill on December 14, 2026, giving the Commerce Department temporary cease-and-desist authority over frontier artificial intelligence models on national-security grounds. This episode, recorded Tuesday, December fifteenth, explains the legislative process from first principles, how the situation arose, the decision makers and their incentives, the key hurdles, where the analysts disagree, and what signals could change the outlook, with all outcomes after this recording unknown.</description>
       <pubDate>Tue, 15 Dec 2026 22:57:22 GMT</pubDate>
@@ -48,16 +58,6 @@
       <itunes:duration>00:18:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-ai-preapproval.chapters.json" type="application/json+chapters"/>
-    </item>
-    <item>
-      <title>Handshakes and Fine Print: Which Countries Will Trump Announce Trade Deals With?</title>
-      <description>Which of twenty-four countries will President Trump personally announce a new trade deal with before the end of twenty twenty-seven (Kalshi KXTRUMPDEALCOUNTRIES-28)? A first-time listener's guide: how Trump's reciprocal trade deals actually work, what counts as a deal under the market's rules, why the India and Vietnam signings at the Miami G twenty may or may not count, the Section three oh one tariff calendar that pushes partners to the table, the countries in play and their incentives, base rates of deal cadence, the three models' fair values by tier and where they disagree, with a primary-source fact-check folded in. Recorded Monday night, December fourteenth, before any further outcome.</description>
-      <pubDate>Tue, 15 Dec 2026 02:29:22 GMT</pubDate>
-      <guid isPermaLink="false">fvr-2026-12-14-trump-deal-countries</guid>
-      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-trump-deal-countries.mp3" length="10571304" type="audio/mpeg"/>
-      <itunes:duration>00:22:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-trump-deal-countries.chapters.json" type="application/json+chapters"/>
     </item>
     <item>
       <title>A Club With No Door: Will the G20 Admit a New Member?</title>
