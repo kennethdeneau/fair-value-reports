@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Gate Without a Key: Will Washington Require Pre-Approval for Advanced AI Releases?</title>
+      <description>Recorded Tuesday, December fifteenth, this episode examines whether the United States will enact a binding federal default-deny approval requirement for advanced artificial-intelligence models before 2028. It draws on the latest bills, reporting on executive discussions, congressional shifts, and industry positions to explain the decision makers, incentives, and hurdles.</description>
+      <pubDate>Tue, 15 Dec 2026 22:53:45 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-ai-preapproval</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-ai-preapproval.mp3" length="8833656" type="audio/mpeg"/>
+      <itunes:duration>00:18:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-ai-preapproval.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Handshakes and Fine Print: Which Countries Will Trump Announce Trade Deals With?</title>
       <description>Which of twenty-four countries will President Trump personally announce a new trade deal with before the end of twenty twenty-seven (Kalshi KXTRUMPDEALCOUNTRIES-28)? A first-time listener's guide: how Trump's reciprocal trade deals actually work, what counts as a deal under the market's rules, why the India and Vietnam signings at the Miami G twenty may or may not count, the Section three oh one tariff calendar that pushes partners to the table, the countries in play and their incentives, base rates of deal cadence, the three models' fair values by tier and where they disagree, with a primary-source fact-check folded in. Recorded Monday night, December fourteenth, before any further outcome.</description>
       <pubDate>Tue, 15 Dec 2026 02:29:22 GMT</pubDate>
