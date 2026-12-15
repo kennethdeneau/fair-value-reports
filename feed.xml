@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Wires from the North: Will Maine Approve Its Wind Contracts Before Mid Twenty Twenty Seven</title>
+      <description>A Maine regulator must announce final approval of signed contracts for both a transmission line and at least 600 megawatts of northern wind power before July 1, 2027, for this market to pay Yes. Three analysts examine the unusual approval path the multi-state deal must follow, the incentives that could speed or stall it, and the narrow calendar that now dominates everything in an episode recorded Tuesday, December 15, 2026.</description>
+      <pubDate>Tue, 15 Dec 2026 23:19:52 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-maine-wind</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-maine-wind.mp3" length="7965338" type="audio/mpeg"/>
+      <itunes:duration>00:16:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-maine-wind.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>A Bridge Too Dear: Will Maryland Award the Key Bridge Main Span on Time?</title>
       <description>Maryland is replacing the Francis Scott Key Bridge after its sudden collapse in 2024. This market (KXKEYCONTRACT-26AUG-27OCT01) asks whether the state will announce the award of the main construction contract to a named builder before October 1, 2027.</description>
       <pubDate>Tue, 15 Dec 2026 23:15:08 GMT</pubDate>

@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-14-maine-wind",
+  "title": "Wires from the North: Will Maine Approve Its Wind Contracts Before Mid Twenty Twenty Seven",
+  "description": "A Maine regulator must announce final approval of signed contracts for both a transmission line and at least 600 megawatts of northern wind power before July 1, 2027, for this market to pay Yes. Three analysts examine the unusual approval path the multi-state deal must follow, the incentives that could speed or stall it, and the narrow calendar that now dominates everything in an episode recorded Tuesday, December 15, 2026.",
+  "path": "episodes/fvr-2026-12-14-maine-wind.mp3",
+  "length": 7965338,
+  "duration": "00:16:34",
+  "seconds": 994,
+  "pubDate": "Tue, 15 Dec 2026 23:19:52 GMT",
+  "published_utc": "2026-12-15T23:19:52.387928+00:00",
+  "chapters": "episodes/fvr-2026-12-14-maine-wind.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-14-key-bridge",
   "title": "A Bridge Too Dear: Will Maryland Award the Key Bridge Main Span on Time?",
   "description": "Maryland is replacing the Francis Scott Key Bridge after its sudden collapse in 2024. This market (KXKEYCONTRACT-26AUG-27OCT01) asks whether the state will announce the award of the main construction contract to a named builder before October 1, 2027.",
