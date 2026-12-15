@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Sixty Is a Stubborn Number: Will the Senate Weaken Its Filibuster?</title>
+      <description>A Kalshi market asks whether the Senate will lower its 60-vote cloture threshold before six deadlines from January 2027 to July 2028. This episode explains how the filibuster works, why the question is live now, who holds the keys, and where the three models see the biggest uncertainties.</description>
+      <pubDate>Tue, 15 Dec 2026 22:56:54 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-filibuster-weakened</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-filibuster-weakened.mp3" length="6765844" type="audio/mpeg"/>
+      <itunes:duration>00:14:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-filibuster-weakened.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>A Gate Without a Key: Will Washington Require Pre-Approval for Advanced AI Releases?</title>
       <description>Recorded Tuesday, December fifteenth, this episode examines whether the United States will enact a binding federal default-deny approval requirement for advanced artificial-intelligence models before 2028. It draws on the latest bills, reporting on executive discussions, congressional shifts, and industry positions to explain the decision makers, incentives, and hurdles.</description>
       <pubDate>Tue, 15 Dec 2026 22:53:45 GMT</pubDate>
