@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Bridge Too Dear: Will Maryland Award the Key Bridge Main Span on Time?</title>
+      <description>Maryland is replacing the Francis Scott Key Bridge after its sudden collapse in 2024. This market (KXKEYCONTRACT-26AUG-27OCT01) asks whether the state will announce the award of the main construction contract to a named builder before October 1, 2027.</description>
+      <pubDate>Tue, 15 Dec 2026 23:15:08 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-key-bridge</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-key-bridge.mp3" length="6532721" type="audio/mpeg"/>
+      <itunes:duration>00:13:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-key-bridge.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>A Brake Pedal for AI: Will Congress Authorize Commerce to Block Frontier Model Launches?</title>
       <description>Senators Banks and Kim introduced a bill on December 14, 2026, giving the Commerce Department temporary cease-and-desist authority over frontier artificial intelligence models on national-security grounds. This episode, recorded Tuesday, December fifteenth, explains the legislative process from first principles, how the situation arose, the decision makers and their incentives, the key hurdles, where the analysts disagree, and what signals could change the outlook, with all outcomes after this recording unknown.</description>
       <pubDate>Tue, 15 Dec 2026 23:14:08 GMT</pubDate>
