@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Unity on the Floor: How Many Will Back Hakeem Jeffries on the First Speaker Ballot?</title>
+      <description>With Democrats holding 260 seats after their midterm gains, a Kalshi ladder market is open on exactly how many votes Hakeem Jeffries will receive on the first Speaker roll call. This episode explains the election mechanics, the December concessions that folded an organized progressive revolt, the handful of remaining holdouts and attendance risks, where the three models differ, and the signals that could still shift the picture. (recorded Tuesday, December fifteenth; outcomes after this recording are not known)</description>
+      <pubDate>Tue, 15 Dec 2026 23:04:02 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-jeffries-votes</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-jeffries-votes.mp3" length="8131769" type="audio/mpeg"/>
+      <itunes:duration>00:16:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-jeffries-votes.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Two's Company: Will Hong Kong License a Third Stablecoin Issuer Before 2028?</title>
       <description>Hong Kong licensed only two stablecoin issuers from dozens of applicants and has kept the field narrow since April 2026. This episode explores the regulator's caution, the decision process, historical patterns, and what could prompt a third license before 2028. (KXHKSTABLECOIN)</description>
       <pubDate>Tue, 15 Dec 2026 23:02:58 GMT</pubDate>
