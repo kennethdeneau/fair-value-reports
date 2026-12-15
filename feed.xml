@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Will the G20 Agree on a Declaration in Miami?</title>
+      <description>Will the G twenty issue a joint leaders' declaration at the Miami summit (Kalshi KXG20DECLARATION-27)? A first-time listener's guide: what the G twenty is and how a declaration gets made, why this summit is different, the fight over most-favored-nation trade language, Brazil's choices, the decision makers and their incentives, base rates including Johannesburg 2025, the three models' fair values and where they disagree, with a primary-source fact-check folded in. Recorded Monday night, December fourteenth, before any outcome.</description>
+      <pubDate>Tue, 15 Dec 2026 01:32:57 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-g20-declaration</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-g20-declaration.mp3" length="10243394" type="audio/mpeg"/>
+      <itunes:duration>00:21:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-g20-declaration.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>New York's Data Center Moratorium Bill on Hochul's Desk</title>
       <description>Will any state enact a data center moratorium by December 31, 2026 (Polymarket International, Polymarket US, and Kalshi KXDCMORATORIUMLAW-27JAN01), and will Hochul sign the data center moratorium bill in 2026? The post-delivery rerun after New York's bill reached the governor: how it arose, the governor's clock, chapter amendments explained, the decision makers and their incentives, where the models disagree, and a primary-source fact check.</description>
       <pubDate>Sat, 12 Dec 2026 14:29:18 GMT</pubDate>
