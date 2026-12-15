@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Brake Pedal for AI: Will Congress Authorize Commerce to Block Frontier Model Launches?</title>
+      <description>Senators Banks and Kim introduced a bill on December 14, 2026, giving the Commerce Department temporary cease-and-desist authority over frontier artificial intelligence models on national-security grounds. This episode, recorded Tuesday, December fifteenth, explains the legislative process from first principles, how the situation arose, the decision makers and their incentives, the key hurdles, where the analysts disagree, and what signals could change the outlook, with all outcomes after this recording unknown.</description>
+      <pubDate>Tue, 15 Dec 2026 22:57:22 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-14-ai-commerce-block</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-ai-commerce-block.mp3" length="8588038" type="audio/mpeg"/>
+      <itunes:duration>00:17:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-14-ai-commerce-block.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Sixty Is a Stubborn Number: Will the Senate Weaken Its Filibuster?</title>
       <description>A Kalshi market asks whether the Senate will lower its 60-vote cloture threshold before six deadlines from January 2027 to July 2028. This episode explains how the filibuster works, why the question is live now, who holds the keys, and where the three models see the biggest uncertainties.</description>
       <pubDate>Tue, 15 Dec 2026 22:56:54 GMT</pubDate>
