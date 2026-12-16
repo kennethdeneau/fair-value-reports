@@ -1,5 +1,41 @@
 [
  {
+  "guid": "fvr-2026-12-14-us-china-ai-summit",
+  "title": "One Topic Only: Will Trump and Xi Ever Hold a Standalone AI Summit?",
+  "description": "Prediction markets ask whether President Trump and President Xi or Premier Li will hold a standalone bilateral summit primarily on artificial intelligence before three 2027 and 2028 deadlines (KXUSCHINAAISUMMIT). This episode explains the stalled preparatory talks, the leaders' incentives, the strict resolution rules, and what could force a dedicated meeting.",
+  "path": "episodes/fvr-2026-12-14-us-china-ai-summit.mp3",
+  "length": 6747971,
+  "duration": "00:14:02",
+  "seconds": 842,
+  "pubDate": "Wed, 16 Dec 2026 12:59:30 GMT",
+  "published_utc": "2026-12-16T12:59:30.264248+00:00",
+  "chapters": "episodes/fvr-2026-12-14-us-china-ai-summit.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-14-us-china-ai-pause",
+  "title": "An Unproposed Pause: Will America and China Halt Frontier AI Training?",
+  "description": "After the December 15 Trump-Xi dinner at the Group of Twenty produced no AI language in either readout, this market asks whether the two governments will commit to a shared training suspension covering all labs before July 1, 2027 or January 1, 2028. Claude is the most skeptical because it sees little evidence either side wants a ceiling, while Grok places more weight on shocks and residual paths.",
+  "path": "episodes/fvr-2026-12-14-us-china-ai-pause.mp3",
+  "length": 7532310,
+  "duration": "00:15:40",
+  "seconds": 940,
+  "pubDate": "Wed, 16 Dec 2026 12:59:30 GMT",
+  "published_utc": "2026-12-16T12:59:30.264248+00:00",
+  "chapters": "episodes/fvr-2026-12-14-us-china-ai-pause.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-14-us-ai-lab-china",
+  "title": "Inspectors Wanted: Will America Get Inside a Chinese AI Lab?",
+  "description": "A new contract asks whether a U.S. official will ever conduct a hands-on technical inspection of a Chinese artificial-intelligence facility, with strict rules on what counts. Three models see almost no chance before 2028 though they differ on how small that almost is (KXUSCHINAAILABVISIT-28).",
+  "path": "episodes/fvr-2026-12-14-us-ai-lab-china.mp3",
+  "length": 7406606,
+  "duration": "00:15:25",
+  "seconds": 925,
+  "pubDate": "Wed, 16 Dec 2026 12:59:30 GMT",
+  "published_utc": "2026-12-16T12:59:30.264248+00:00",
+  "chapters": "episodes/fvr-2026-12-14-us-ai-lab-china.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-14-maine-wind",
   "title": "Wires from the North: Will Maine Approve Its Wind Contracts Before Mid Twenty Twenty Seven",
   "description": "A Maine regulator must announce final approval of signed contracts for both a transmission line and at least 600 megawatts of northern wind power before July 1, 2027, for this market to pay Yes. Three analysts examine the unusual approval path the multi-state deal must follow, the incentives that could speed or stall it, and the narrow calendar that now dominates everything in an episode recorded Tuesday, December 15, 2026.",
