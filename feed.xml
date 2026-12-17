@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Thirsty Machines: Will Tennessee Regulate Data Center Water Use?</title>
+      <description>A prediction market asks whether Tennessee will regulate data center water use before August 1, 2027. This episode explains how Tennessee makes laws, why data center water has become a political issue, what is still undecided, who decides and what they want, and what the precedents suggest. It gives the three models' fair values once, then summarizes where they disagree: mainly how likely a standalone water bill is to be introduced and passed. Fact-check findings are folded in.</description>
+      <pubDate>Thu, 17 Dec 2026 13:04:37 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-17-tennessee-dc-water</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-17-tennessee-dc-water.mp3" length="5694948" type="audio/mpeg"/>
+      <itunes:duration>00:11:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-17-tennessee-dc-water.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Last Call on Lower Broadway: Will Nashville Commercial Property Tax Relief Become Law?</title>
       <description>A prediction market asks whether Nashville commercial property tax relief will become law before June 1, 2027. This episode explains how property taxes work in Nashville and Tennessee, why the market exists, what is still undecided, who decides and what they want, and what the precedents suggest. It gives the three models' fair values once, then summarizes where they disagree: mainly whether an existing city ordinance already counts, how likely a statewide cap is to pass, and whether it would take effect in time. Fact-check findings are folded in.</description>
       <pubDate>Thu, 17 Dec 2026 12:29:00 GMT</pubDate>
