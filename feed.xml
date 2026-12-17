@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Crude Diplomacy: Will America and China Agree to Refine American Oil in China?</title>
+      <description>A prediction market asks whether the United States and China will agree to ship American crude oil to China for refining, and by when. This episode explains how oil trade and refining work between the two countries, how the trade truce and the Board of Trade are structured, why the question is live now after President Trump's G20 proposal, what is undecided, who decides and what they want, and what the Phase One purchase record suggests. It gives the three models' fair values once, then where they disagree: January and the commerce ministry's December seventeenth extension statement, the later windows of twenty twenty-seven, and a standalone energy deal. Fact-check corrections are folded in.</description>
+      <pubDate>Thu, 17 Dec 2026 07:48:34 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-17-us-china-crude-refining</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-17-us-china-crude-refining.mp3" length="10499570" type="audio/mpeg"/>
+      <itunes:duration>00:21:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-17-us-china-crude-refining.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>The Stopgap After the Stopgap: When Will the Next Government Funding Bill Become Law?</title>
       <description>A prediction market asks when the next law funding the whole federal government will be signed. This episode explains how federal funding and continuing resolutions work, why the question is live now (the December 12 stopgap running to March 19, and the new Democratic-majority Congress on January 3), what is undecided, who decides and what they want, and how recent Friday deadlines have ended. It gives the three models' fair values once, then where they disagree: how much chance sits before Friday, March 19, why Saturday is the likeliest day, and the risk of an impasse. Fact-check corrections are folded in.</description>
       <pubDate>Thu, 17 Dec 2026 07:24:46 GMT</pubDate>
