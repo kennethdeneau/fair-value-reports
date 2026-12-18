@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Law in Search of a Vehicle: When Will Chip Export Restrictions Become U.S. Law?</title>
+      <description>A four-strike prediction market asks when federal legislation restricting exports of advanced artificial intelligence chips or chipmaking equipment will become United States law: before January first, March first, or July first of twenty twenty-seven, or before January first, twenty twenty-eight. This episode explains how the broad statutory test differs from the narrower chip-security market, why the annual defense bill collapsed, where the Senate hotline and Rand Paul's reported hold stand, how seven-to-eight-day presidential signing lags squeeze the December deadline, and why the incoming Democratic Congress changes scheduling without removing presidential veto risk. It gives the three models' fair values and the desk's own estimates once, then explains where they disagree and what to watch.</description>
+      <pubDate>Fri, 18 Dec 2026 17:18:32 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-18-chip-export-restrictions-law</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-chip-export-restrictions-law.mp3" length="7719323" type="audio/mpeg"/>
+      <itunes:duration>00:16:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-chip-export-restrictions-law.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Location Optional: Will a Law Requiring Location Checks on Exported AI Chips Pass in Twenty Twenty-Six?</title>
       <description>A prediction market asks whether legislation that requires location-verification security mechanisms on certain advanced chips before export will become law before January first, twenty twenty-seven (Kalshi KXBILLS-CHIP). This episode explains what the market requires, how a bill becomes law at the end of a Congress, why the chip bills lost the defense bill, the reported Rand Paul hold, and whether the flexible later versions of the Chip Security Act would count. It gives the three models' fair values and the desk's own estimate once, then explains where they disagree and what to watch.</description>
       <pubDate>Fri, 18 Dec 2026 14:12:23 GMT</pubDate>
