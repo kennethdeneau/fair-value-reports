@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Location Optional: Will a Law Requiring Location Checks on Exported AI Chips Pass in Twenty Twenty-Six?</title>
+      <description>A prediction market asks whether legislation that requires location-verification security mechanisms on certain advanced chips before export will become law before January first, twenty twenty-seven (Kalshi KXBILLS-CHIP). This episode explains what the market requires, how a bill becomes law at the end of a Congress, why the chip bills lost the defense bill, the reported Rand Paul hold, and whether the flexible later versions of the Chip Security Act would count. It gives the three models' fair values and the desk's own estimate once, then explains where they disagree and what to watch.</description>
+      <pubDate>Fri, 18 Dec 2026 14:12:23 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-18-export-control-chip-security</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-export-control-chip-security.mp3" length="5597161" type="audio/mpeg"/>
+      <itunes:duration>00:11:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-export-control-chip-security.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Beef, Quotas and a Deferred Vote: Will Trump Announce a New Trade Deal with Argentina?</title>
       <description>A prediction market asks whether President Trump will personally announce a new trade deal with Argentina before twenty twenty-eight (Kalshi KXTRUMPDEALCOUNTRIES-28-ARG). This episode explains what counts as a new trade deal, how the current United States and Argentina agreement came about, the Senate deferral to December twenty-second, the extra beef quota that expires December thirty-first, and the unfinished steel question. It gives the three models' fair values and the desk's own estimate once, then explains where they disagree.</description>
       <pubDate>Fri, 18 Dec 2026 13:25:13 GMT</pubDate>
