@@ -20,6 +20,26 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Promise in Search of a Statute: Will New York City Guarantee Free Child Care for All Two-Year-Olds?</title>
+      <description>A prediction market asks whether New York City will guarantee free child care for all two-year-olds before January first, twenty twenty-eight (Kalshi KXNYC2KGUARANTEE-28JAN01). This episode explains what counts as a binding guarantee, how the city's new two-K program works and who pays for it, why December's funding news sharpened the question, and who decides. It covers the precedent of the state's pre-kindergarten mandate, gives the three models' fair values and the Kalshi book once, and then explains where the models disagree and what to watch.</description>
+      <pubDate>Sat, 19 Dec 2026 03:28:39 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-18-nyc-free-childcare-2yo</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-nyc-free-childcare-2yo.mp3" length="6022865" type="audio/mpeg"/>
+      <itunes:duration>00:12:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-nyc-free-childcare-2yo.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Missouri's Missing Primary: Will Missouri Restore Its State-Run Presidential Primary?</title>
+      <description>A prediction market asks whether Missouri will restore its state-run presidential primary before January first, twenty twenty-eight (Kalshi KXMOPRESPRIMARYLAW-28JAN01). This episode explains what counts as restoration, how Missouri's legislature and its Senate filibuster work, why the twenty twenty-six attempt came closest yet, and who controls the floor in both chambers. It covers the record of failed restoration bills, gives the three models' fair values and the Kalshi book once, and then explains where the models disagree and what to watch.</description>
+      <pubDate>Sat, 19 Dec 2026 03:28:39 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-18-missouri-presidential-primary</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-missouri-presidential-primary.mp3" length="5835846" type="audio/mpeg"/>
+      <itunes:duration>00:12:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-18-missouri-presidential-primary.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>A Law in Search of a Vehicle: When Will Chip Export Restrictions Become U.S. Law?</title>
       <description>A four-strike prediction market asks when federal legislation restricting exports of advanced artificial intelligence chips or chipmaking equipment will become United States law: before January first, March first, or July first of twenty twenty-seven, or before January first, twenty twenty-eight. This episode explains how the broad statutory test differs from the narrower chip-security market, why the annual defense bill collapsed, where the Senate hotline and Rand Paul's reported hold stand, how seven-to-eight-day presidential signing lags squeeze the December deadline, and why the incoming Democratic Congress changes scheduling without removing presidential veto risk. It gives the three models' fair values and the desk's own estimates once, then explains where they disagree and what to watch.</description>
       <pubDate>Fri, 18 Dec 2026 17:18:32 GMT</pubDate>
