@@ -1,5 +1,77 @@
 [
  {
+  "guid": "fvr-2026-12-20-bills-2027-pass1",
+  "title": "Fourteen Bets on a Divided Washington: Which Bills Will Become Law in Twenty Twenty-Seven?",
+  "description": "A fourteen-strike prediction market asks which federal policy changes will become law in the United States during calendar year 2027 (Kalshi KXBILLS-27JAN). This Pass 1 overview explains how each contract settles, how a bill becomes law, why the question is live after the midterms handed Democrats both chambers, what is undecided, and who decides. It gives the three models' fair values for all fourteen strikes and the Kalshi book once, notes that the insulin cap and wildfire reviews strikes later got standalone deep dives, and then explains where the models disagree and what to watch.",
+  "path": "episodes/fvr-2026-12-20-bills-2027-pass1.mp3",
+  "length": 6696679,
+  "duration": "00:13:56",
+  "seconds": 836,
+  "pubDate": "Sun, 20 Dec 2026 15:58:42 GMT",
+  "published_utc": "2026-12-20T15:58:42.332597+00:00",
+  "chapters": "episodes/fvr-2026-12-20-bills-2027-pass1.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-20-bills-2027-insulin",
+  "title": "The Cap Everyone Likes and Nobody Passes: Will an Insulin Cap for Private Insurance Become Law in Twenty Twenty-Seven?",
+  "description": "A prediction market asks whether a cap on insulin costs for privately insured patients will become law in 2027 (Kalshi KXBILLS-27JAN, insulin cap strike). This standalone deep-dive episode explains what counts as a qualifying cap, how the bill stalled in the outgoing Congress, why Democratic leaders put it on their early agendas, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.",
+  "path": "episodes/fvr-2026-12-20-bills-2027-insulin.mp3",
+  "length": 3690824,
+  "duration": "00:07:41",
+  "seconds": 461,
+  "pubDate": "Sun, 20 Dec 2026 15:58:42 GMT",
+  "published_utc": "2026-12-20T15:58:42.332597+00:00",
+  "chapters": "episodes/fvr-2026-12-20-bills-2027-insulin.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-20-bills-2027-fofa",
+  "title": "A Matter of Days: Will Faster Wildfire Prevention Reviews Become Law in Twenty Twenty-Seven?",
+  "description": "A prediction market asks whether legislation speeding up environmental reviews for wildfire prevention will become law in 2027 (Kalshi KXBILLS-27JAN, wildfire reviews strike). This standalone deep-dive episode explains what counts, how a passed bill reaches the president, why the Save Our Sequoias Act may decide the strike on timing alone, and who controls delivery and signing. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.",
+  "path": "episodes/fvr-2026-12-20-bills-2027-fofa.mp3",
+  "length": 4147062,
+  "duration": "00:08:38",
+  "seconds": 518,
+  "pubDate": "Sun, 20 Dec 2026 15:58:42 GMT",
+  "published_utc": "2026-12-20T15:58:42.332597+00:00",
+  "chapters": "episodes/fvr-2026-12-20-bills-2027-fofa.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-20-cc-interest-rate-cap",
+  "title": "A Ceiling Everyone Praises and Nobody Has Built: How Low Will the US Cap Credit Card Interest Rates?",
+  "description": "A three-strike prediction market asks whether the United States will cap consumer credit card interest rates at 18%, 14% or 10% or lower before 2028 (Kalshi KXCCAPR-28JAN01). This episode explains what counts as a binding nationwide cap, why the idea is more plausible than at any time in a generation, and who decides in a Congress Democrats now control. It gives the three models' fair values for all three strikes and the Kalshi book once, and then explains where the models disagree, mainly over the Senate, and what to watch.",
+  "path": "episodes/fvr-2026-12-20-cc-interest-rate-cap.mp3",
+  "length": 3806313,
+  "duration": "00:07:55",
+  "seconds": 475,
+  "pubDate": "Sun, 20 Dec 2026 15:58:42 GMT",
+  "published_utc": "2026-12-20T15:58:42.332597+00:00",
+  "chapters": "episodes/fvr-2026-12-20-cc-interest-rate-cap.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-20-karen-baker-arkansas-cj",
+  "title": "The Chief Justice Who Would Not Go: Will Karen Baker Be Out as Arkansas Chief Justice?",
+  "description": "A three-strike prediction market asks whether Karen Baker will cease to be chief justice of the Arkansas Supreme Court before February 1, 2027, July 1, 2027 or January 1, 2028 (Kalshi KXKARENBAKEROUT-28JAN01). This episode explains what counts as leaving office, how a suspended elected judge can be removed, why the bar-exam scandal brought the question to a head, and who decides. It gives the three models' fair values for all three strikes and the Kalshi book once, and then explains where the models disagree, mainly over how she would leave, and what to watch.",
+  "path": "episodes/fvr-2026-12-20-karen-baker-arkansas-cj.mp3",
+  "length": 3816486,
+  "duration": "00:07:56",
+  "seconds": 476,
+  "pubDate": "Sun, 20 Dec 2026 15:58:42 GMT",
+  "published_utc": "2026-12-20T15:58:42.332597+00:00",
+  "chapters": "episodes/fvr-2026-12-20-karen-baker-arkansas-cj.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-20-ri-ai-safety-lawsuit",
+  "title": "A Long Shot on a Short Clock: Will Rhode Island Win Its AI Safety Lawsuit?",
+  "description": "A prediction market asks whether the State of Rhode Island will win its AI safety lawsuit before 2029 (Kalshi KXSTATEAISUIT-29). This episode explains what counts as a superior outcome at the trial level, how a federal civil case proceeds, why four states sued the major AI developers in December, and who decides. It gives the three models' fair values and the Kalshi book once, and then explains where the models disagree, mainly over timing, and what to watch.",
+  "path": "episodes/fvr-2026-12-20-ri-ai-safety-lawsuit.mp3",
+  "length": 3954660,
+  "duration": "00:08:14",
+  "seconds": 494,
+  "pubDate": "Sun, 20 Dec 2026 15:58:42 GMT",
+  "published_utc": "2026-12-20T15:58:42.332597+00:00",
+  "chapters": "episodes/fvr-2026-12-20-ri-ai-safety-lawsuit.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-18-nyc-free-childcare-2yo",
   "title": "A Promise in Search of a Statute: Will New York City Guarantee Free Child Care for All Two-Year-Olds?",
   "description": "A prediction market asks whether New York City will guarantee free child care for all two-year-olds before January first, twenty twenty-eight (Kalshi KXNYC2KGUARANTEE-28JAN01). This episode explains what counts as a binding guarantee, how the city's new two-K program works and who pays for it, why December's funding news sharpened the question, and who decides. It covers the precedent of the state's pre-kindergarten mandate, gives the three models' fair values and the Kalshi book once, and then explains where the models disagree and what to watch.",
