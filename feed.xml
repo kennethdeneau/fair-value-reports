@@ -20,6 +20,66 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Testing Times: Will Pre-Release Safety Tests for General-Purpose AI Become Law in Twenty Twenty-Seven?</title>
+      <description>A prediction market asks whether pre-release safety tests for general-purpose AI will become law in 2027 (Kalshi KXBILLS-27JAN, AI safety tests strike). This standalone deep-dive episode explains what counts as a qualifying testing law, how today's federal testing works, why Democratic leaders have made AI guardrails a priority, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.</description>
+      <pubDate>Mon, 21 Dec 2026 00:39:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-20-bills-2027-aitest</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-aitest.mp3" length="4505510" type="audio/mpeg"/>
+      <itunes:duration>00:09:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-aitest.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>A Delay Counts: Will a Rollback of Medicaid Provider Tax Cuts Become Law in Twenty Twenty-Seven?</title>
+      <description>A prediction market asks whether a delay or reversal of scheduled Medicaid provider tax cuts will become law in 2027 (Kalshi KXBILLS-27JAN, provider tax strike). This standalone deep-dive episode explains what counts, how the provider tax safe harbor works, why the first scheduled cut lands in October twenty twenty-seven, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree, including the arithmetic push on Grok, and what to watch.</description>
+      <pubDate>Mon, 21 Dec 2026 00:39:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-20-bills-2027-provtax</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-provtax.mp3" length="4141877" type="audio/mpeg"/>
+      <itunes:duration>00:08:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-provtax.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Riding the Highway Bill: Will Federal Rules for Freight Rail Defect Detectors Become Law in Twenty Twenty-Seven?</title>
+      <description>A prediction market asks whether federal rules for freight rail defect detectors will become law in 2027 (Kalshi KXBILLS-27JAN, freight rail detectors strike). This standalone deep-dive episode explains what counts, how the Railway Safety Act language reached a House highway bill, why the transport calendar matters more than the policy, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.</description>
+      <pubDate>Mon, 21 Dec 2026 00:39:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-20-bills-2027-rail</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-rail.mp3" length="3788259" type="audio/mpeg"/>
+      <itunes:duration>00:07:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-rail.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Consent or a Ban: Will Parental Consent for Teens Using AI Chatbots Become Law in Twenty Twenty-Seven?</title>
+      <description>A prediction market asks whether a parental consent requirement for teens using AI chatbots will become law in 2027 (Kalshi KXBILLS-27JAN, AI chatbot consent strike). This standalone deep-dive episode explains what counts, which bills match the rule and which do not, why children's online safety bills keep stalling, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.</description>
+      <pubDate>Mon, 21 Dec 2026 00:39:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-20-bills-2027-chat</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-chat.mp3" length="4005811" type="audio/mpeg"/>
+      <itunes:duration>00:08:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-chat.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Extensions and Deadlines: Will a Multiyear Surface Transportation Reauthorization Become Law in Twenty Twenty-Seven?</title>
+      <description>A prediction market asks whether a multiyear surface transportation reauthorization will become law in 2027 (Kalshi KXBILLS-27JAN, surface transport strike). This standalone deep-dive episode explains what counts, how highway and transit programs are renewed, why short extensions keep the pressure off, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.</description>
+      <pubDate>Mon, 21 Dec 2026 00:39:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-20-bills-2027-surf</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-surf.mp3" length="3873020" type="audio/mpeg"/>
+      <itunes:duration>00:08:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-surf.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>The Bill That Always Passes, Until It Didn't: Will the Fiscal Twenty Twenty-Eight Defense Authorization Become Law in Twenty Twenty-Seven?</title>
+      <description>A prediction market asks whether the fiscal year 2028 National Defense Authorization Act will become law in 2027 (Kalshi KXBILLS-27JAN, defense authorization strike). This standalone deep-dive episode explains what counts, how the annual defense bill is made, why this year's bill failed over the Iran war, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree, including Grok's team label, and what to watch.</description>
+      <pubDate>Mon, 21 Dec 2026 00:39:40 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-20-bills-2027-ndaa</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-ndaa.mp3" length="3709102" type="audio/mpeg"/>
+      <itunes:duration>00:07:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-20-bills-2027-ndaa.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Fourteen Bets on a Divided Washington: Which Bills Will Become Law in Twenty Twenty-Seven?</title>
       <description>A fourteen-strike prediction market asks which federal policy changes will become law in the United States during calendar year 2027 (Kalshi KXBILLS-27JAN). This Pass 1 overview explains how each contract settles, how a bill becomes law, why the question is live after the midterms handed Democrats both chambers, what is undecided, and who decides. It gives the three models' fair values for all fourteen strikes and the Kalshi book once, notes that the insulin cap and wildfire reviews strikes later got standalone deep dives, and then explains where the models disagree and what to watch.</description>
       <pubDate>Sun, 20 Dec 2026 15:58:42 GMT</pubDate>
