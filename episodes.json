@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-22-drug-origin-labels",
+  "title": "Made in Where?: Will the U.S. Require Origin Labels on Prescription Drugs?",
+  "description": "A prediction market asks whether a new federal country-of-origin labeling requirement for prescription drugs will become law in the United States, judged at two deadlines: before July 1, 2027 and before January 1, 2028 (Kalshi KXDRUGORIGIN-LABEL). This episode explains what a drug label reveals today, what counts as a qualifying requirement, the Senate bill that stalled in December, the 2027 FDA user-fee renewal that all three models see as the main vehicle, the FDA rulemaking route, and the bill-wording wrinkle. It gives the three models' fair values once, briefly explains where they disagreed, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-drug-origin-labels.mp3",
+  "length": 6876362,
+  "duration": "00:14:18",
+  "seconds": 858,
+  "pubDate": "Tue, 22 Dec 2026 21:13:04 GMT",
+  "published_utc": "2026-12-22T21:13:04.632878+00:00",
+  "chapters": "episodes/fvr-2026-12-22-drug-origin-labels.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-22-hemp-thc-cap-relief",
   "title": "High Hopes, Low Bar: Will Congress Let Stronger Hemp Products Back on the Market?",
   "description": "A prediction market asks whether a federal law will allow finished hemp-derived products above the 0.4 mg THC cap, judged at five deadlines from March 1, 2027 to January 1, 2028 (Kalshi KXHEMPRELIEF-26DEC). This episode explains the cap, why the market exists now, what counts as relief and what does not, the spending bills that could carry it, and who decides. It gives the three models' fair values once, explains why Claude sits below ChatGPT and Grok, and lists what to watch.",
