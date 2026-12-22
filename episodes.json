@@ -1,5 +1,53 @@
 [
  {
+  "guid": "fvr-2026-12-22-texas-operation-lone-star",
+  "title": "A Long Goodbye on the Border: Will Texas End Operation Lone Star Before July First?",
+  "description": "A prediction market asks whether Texas will end Operation Lone Star, its joint state police and National Guard border mission, before July 1, 2027 (Kalshi KXTXLONESTAR-27JUL01). This episode explains how the operation works, why the election of a new Democratic governor brought the question up, what the contract's fine print counts and excludes, and who decides. It gives the three models' fair values once, explains why they split, mainly over whether Governor-elect Hinojosa would choose a full end and whether it would take effect in time, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-texas-operation-lone-star.mp3",
+  "length": 4774752,
+  "duration": "00:09:56",
+  "seconds": 596,
+  "pubDate": "Tue, 22 Dec 2026 17:41:13 GMT",
+  "published_utc": "2026-12-22T17:41:13.334669+00:00",
+  "chapters": "episodes/fvr-2026-12-22-texas-operation-lone-star.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-ganges-water-deal",
+  "title": "Water Under the Barrage: Will India and Bangladesh Reach a Ganges Water-Sharing Deal?",
+  "description": "A prediction market asks whether India and Bangladesh will reach a new Ganges water-sharing agreement before July 1, 2027 (Kalshi KXGANGES-27). This episode explains how the Ganges is shared, why the thirty-year treaty lapsed in December, what counts as a deal under the contract, and who decides. It gives the three models' fair values once, explains why they split, mainly over whether a deal can come without a leaders' summit, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-ganges-water-deal.mp3",
+  "length": 4516063,
+  "duration": "00:09:24",
+  "seconds": 564,
+  "pubDate": "Tue, 22 Dec 2026 17:41:13 GMT",
+  "published_utc": "2026-12-22T17:41:13.334669+00:00",
+  "chapters": "episodes/fvr-2026-12-22-ganges-water-deal.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-chinese-farmland-ban",
+  "title": "Forbidden Acres: Will the U.S. Ban Chinese Purchases of U.S. Farmland?",
+  "description": "A prediction market asks whether the United States will enact a federal ban on new Chinese purchases of U.S. farmland before January 1, 2028 (Kalshi KXCHINAFARMBAN-BAN-28JAN01). This episode explains the current federal rules on foreign farmland ownership, why Congress dropping a ban from this month's farm bill brought the question up, what exactly counts as a ban, and who decides. It gives the three models' fair values once, explains why they split, mainly over a Democratic Congress and a reluctant president, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-chinese-farmland-ban.mp3",
+  "length": 4779928,
+  "duration": "00:09:57",
+  "seconds": 597,
+  "pubDate": "Tue, 22 Dec 2026 17:41:13 GMT",
+  "published_utc": "2026-12-22T17:41:13.334669+00:00",
+  "chapters": "episodes/fvr-2026-12-22-chinese-farmland-ban.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-lake-ontario-renaming-court",
+  "title": "A Lake by Any Other Name: Will a Court Overturn the Lake Ontario Renaming?",
+  "description": "A prediction market asks whether a federal court will overturn the U.S. federal renaming of Lake Ontario to Lake America before July 1, 2027 (Kalshi KXLAKEAMERICACOURT-ONTARIO27). This episode explains how official American place names are set, why Rochester and Monroe County sued, what kind of ruling counts, and who controls the pace of the case. It gives the three models' fair values once, explains why they split, mainly over how quickly a federal court can reach a final ruling, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-lake-ontario-renaming-court.mp3",
+  "length": 4398046,
+  "duration": "00:09:09",
+  "seconds": 549,
+  "pubDate": "Tue, 22 Dec 2026 17:41:13 GMT",
+  "published_utc": "2026-12-22T17:41:13.334669+00:00",
+  "chapters": "episodes/fvr-2026-12-22-lake-ontario-renaming-court.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-20-bills-2027-aitest",
   "title": "Testing Times: Will Pre-Release Safety Tests for General-Purpose AI Become Law in Twenty Twenty-Seven?",
   "description": "A prediction market asks whether pre-release safety tests for general-purpose AI will become law in 2027 (Kalshi KXBILLS-27JAN, AI safety tests strike). This standalone deep-dive episode explains what counts as a qualifying testing law, how today's federal testing works, why Democratic leaders have made AI guardrails a priority, and who decides. It gives the three models' fair values from the standalone run, compares them with the first-pass run and the Kalshi book once, and then explains where the models disagree and what to watch.",
