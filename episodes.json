@@ -1,5 +1,77 @@
 [
  {
+  "guid": "fvr-2026-12-22-china-chip-retaliation",
+  "title": "Waiting for Beijing's Answer: When Will China Retaliate Over U.S. Chip Curbs?",
+  "description": "A prediction market asks when China will retaliate over U.S. chip curbs, judged at five deadlines: before January 1, February 1, April 1 and July 1, 2027, and before January 1, 2028 (Kalshi KXCHINACHIPRETAL-28JAN01). This episode explains what counts as retaliation under the rules, how U.S. chip controls and China's countermeasures work, the chip export bill now awaiting the president, the reported Chinese signal that it will hold fire until the law is implemented, and who decides on each side. It gives the three models' fair values once, explains where Grok stands apart on the full year, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-china-chip-retaliation.mp3",
+  "length": 6555597,
+  "duration": "00:13:38",
+  "seconds": 818,
+  "pubDate": "Thu, 24 Dec 2026 14:22:21 GMT",
+  "published_utc": "2026-12-24T14:22:21.864252+00:00",
+  "chapters": "episodes/fvr-2026-12-22-china-chip-retaliation.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-hinojosa-tx-dc-permits",
+  "title": "Pause and Effect: Will Texas's New Governor Freeze Data Center Permits?",
+  "description": "A prediction market asks whether Texas Governor-elect Gina Hinojosa will put a statewide pause on state data center permits into effect, judged at four deadlines: before February 1, April 1 and July 1, 2027, and before January 1, 2028 (Kalshi KXTXDCPAUSE-28). This episode explains what counts as a pause, why the governor's power over state agencies is limited, the Republican precedent from 2026, the makeup of the environmental commission, and the confirmation math in the Texas Senate. It gives the three models' fair values once, explains why Claude is well below ChatGPT and Grok, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-hinojosa-tx-dc-permits.mp3",
+  "length": 5773754,
+  "duration": "00:12:01",
+  "seconds": 721,
+  "pubDate": "Thu, 24 Dec 2026 14:22:21 GMT",
+  "published_utc": "2026-12-24T14:22:21.786902+00:00",
+  "chapters": "episodes/fvr-2026-12-22-hinojosa-tx-dc-permits.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-trump-library-red-cross",
+  "title": "A Deed, a Charity and a President's Foundation: Will Trump's Library Get Title to the Red Cross Headquarters?",
+  "description": "A prediction market asks whether the Donald J. Trump Presidential Library Foundation will acquire legal title to the historic headquarters of the American Red Cross in Washington, judged at three deadlines: before April 1, 2027, before July 1, 2027 and before January 1, 2028 (Kalshi KXREDCROSSHQ-28). This episode explains why a signed sale contract is not enough, who owns the building, the government's power to sell it, the signed sale announced in December, the president's own mixed signals, and the Red Cross meeting set for the weekend. It gives the three models' fair values once, explains why they agree on the spring and split afterwards, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-trump-library-red-cross.mp3",
+  "length": 4098262,
+  "duration": "00:08:32",
+  "seconds": 512,
+  "pubDate": "Thu, 24 Dec 2026 14:22:21 GMT",
+  "published_utc": "2026-12-24T14:22:21.702568+00:00",
+  "chapters": "episodes/fvr-2026-12-22-trump-library-red-cross.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-intel-crescent-island",
+  "title": "One License to Settle It: Will the U.S. License Intel's Crescent Island Chip for China?",
+  "description": "A prediction market asks whether the U.S. Department of Commerce will issue an export license allowing Intel's Crescent Island chip to be sold to China, judged at three deadlines: before July 1, 2027, before October 1, 2027 and before January 1, 2028 (Kalshi KXLICENSECRESCENT-28). This episode explains what counts as a license, how chip export controls work, the reported Chinese buying interest, the chip export bill awaiting the president, and why a sale that needs no license at all would resolve the market No. It gives the three models' fair values once, explains why Claude is the most skeptical, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-intel-crescent-island.mp3",
+  "length": 3950060,
+  "duration": "00:08:13",
+  "seconds": 493,
+  "pubDate": "Thu, 24 Dec 2026 14:22:21 GMT",
+  "published_utc": "2026-12-24T14:22:21.628315+00:00",
+  "chapters": "episodes/fvr-2026-12-22-intel-crescent-island.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-intl-college-athlete-cap",
+  "title": "A Cap Everyone Wants to Fix: Will Congress Repeal the Limit on International College Athletes?",
+  "description": "A prediction market asks whether Congress will pass a law fully repealing the new cap on international athletes on college varsity rosters, judged at two deadlines: before January 1, 2028 and before January 1, 2029 (Kalshi KXATHLETECAP-26DEC). This episode explains the Protect College Sports Act and its cap on foreign players, what a full repeal requires, the backlash from ice hockey, the fixes already on the table, and who controls the agenda in the new Congress. It gives the three models' fair values once, explains why ChatGPT is above Claude and Grok, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-intl-college-athlete-cap.mp3",
+  "length": 3816301,
+  "duration": "00:07:56",
+  "seconds": 476,
+  "pubDate": "Thu, 24 Dec 2026 14:22:21 GMT",
+  "published_utc": "2026-12-24T14:22:21.539856+00:00",
+  "chapters": "episodes/fvr-2026-12-22-intl-college-athlete-cap.chapters.json"
+ },
+ {
+  "guid": "fvr-2026-12-22-hhs-stay-at-home-childcare",
+  "title": "Paying Parents to Mind Their Own Children: When Will HHS Finalize the Stay-at-Home Parent Child Care Rule?",
+  "description": "A prediction market asks when the Department of Health and Human Services will finalize a rule letting states use federal child care money to pay a parent for looking after their own child, judged at four deadlines: before May 1, July 1 and October 1, 2027, and before January 1, 2028 (Kalshi KXCCDFPARENT-26DEC). This episode explains what counts as a qualifying rule, how federal rulemaking works, the proposal issued in December, the risk that the parent-pay provision is dropped, and the incoming Democratic Congress's leverage at the March funding deadline. It gives the three models' fair values once, explains why Grok is below Claude and ChatGPT, and lists what to watch.",
+  "path": "episodes/fvr-2026-12-22-hhs-stay-at-home-childcare.mp3",
+  "length": 3711377,
+  "duration": "00:07:43",
+  "seconds": 463,
+  "pubDate": "Thu, 24 Dec 2026 14:22:21 GMT",
+  "published_utc": "2026-12-24T14:22:21.463274+00:00",
+  "chapters": "episodes/fvr-2026-12-22-hhs-stay-at-home-childcare.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-22-drug-origin-labels",
   "title": "Made in Where?: Will the U.S. Require Origin Labels on Prescription Drugs?",
   "description": "A prediction market asks whether a new federal country-of-origin labeling requirement for prescription drugs will become law in the United States, judged at two deadlines: before July 1, 2027 and before January 1, 2028 (Kalshi KXDRUGORIGIN-LABEL). This episode explains what a drug label reveals today, what counts as a qualifying requirement, the Senate bill that stalled in December, the 2027 FDA user-fee renewal that all three models see as the main vehicle, the FDA rulemaking route, and the bill-wording wrinkle. It gives the three models' fair values once, briefly explains where they disagreed, and lists what to watch.",
