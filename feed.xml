@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Timing of Trump's Next Veto</title>
+      <description>Three models assess when President Trump will next veto legislation after December 30 2026 on Kalshi (KXTRUMPVETONEXT-27). The episode explores the Democratic Congress's push for a Cuba war-powers resolution, leftover bills from the prior session, key decision makers' incentives, and why the analysts differ on January timing versus later months.</description>
+      <pubDate>Thu, 31 Dec 2026 09:05:09 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-31-trump-next-veto</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-31-trump-next-veto.mp3" length="20057522" type="audio/mpeg"/>
+      <itunes:duration>00:41:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-31-trump-next-veto.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>The Lever Beijing Hesitates to Pull: Will China Ban Rare Earth Exports to the U.S.?</title>
       <description>A prediction market asks whether China will ban rare earth exports to the United States, judged at four deadlines: before February 1, April 1 and July 1, 2027, and before January 1, 2028 (Kalshi KXCHINARAREBAN-28JAN01). This episode explains what counts as a ban under the rules, how China's rare earth export controls work, why a new American chip law has put the question back on the table, and why Beijing prefers to squeeze supply quietly. It covers the decision makers on both sides, the record of past confrontations, and the news and fact checks through December 30. It gives the three models' fair values once, explains why Claude is well below ChatGPT and Grok, and lists what to watch.</description>
       <pubDate>Wed, 30 Dec 2026 18:41:59 GMT</pubDate>
