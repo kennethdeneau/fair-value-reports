@@ -20,6 +20,16 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/fair-value-reports/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Texas New Governor and Abbott's Immigration Order</title>
+      <description>A market asks whether Gina Hinojosa will formally revoke Greg Abbott's Executive Order GA-54 on state assistance to federal immigration enforcement by one of four deadlines through early 2028 (KXTXICEREVOKE-26DEC). This episode explains how the situation arose, the governor's incentives and hurdles, where the three models differ in their qualitative views, and what to watch next.</description>
+      <pubDate>Thu, 31 Dec 2026 09:47:38 GMT</pubDate>
+      <guid isPermaLink="false">fvr-2026-12-31-hinojosa-tx-ice-order</guid>
+      <enclosure url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-31-hinojosa-tx-ice-order.mp3" length="16264635" type="audio/mpeg"/>
+      <itunes:duration>00:33:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://kennethdeneau.github.io/fair-value-reports/episodes/fvr-2026-12-31-hinojosa-tx-ice-order.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Georgia Data Center Tax Cutoff Outlook</title>
       <description>Three models examine whether Georgia will stop issuing new sales tax exemptions for data centers under a Kalshi contract with resolution dates in early 2027 and 2028. They agree the main path runs through the new Democratic governor and legislature but differ on negotiation risks and late-year chances.</description>
       <pubDate>Thu, 31 Dec 2026 09:43:32 GMT</pubDate>
