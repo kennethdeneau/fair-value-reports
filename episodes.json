@@ -1,5 +1,17 @@
 [
  {
+  "guid": "fvr-2026-12-31-japan-2027-budget",
+  "title": "Japan's Budget Passage Timing",
+  "description": "A prediction market asks when Japan's National Diet will give final approval to the fiscal 2027 initial budget. Three models largely agree it will happen in late March but differ on exactly how early the lower house can schedule its vote and how much delay the upper house will demand.",
+  "path": "episodes/fvr-2026-12-31-japan-2027-budget.mp3",
+  "length": 17190212,
+  "duration": "00:35:46",
+  "seconds": 2146,
+  "pubDate": "Thu, 31 Dec 2026 10:16:37 GMT",
+  "published_utc": "2026-12-31T10:16:37.833354+00:00",
+  "chapters": "episodes/fvr-2026-12-31-japan-2027-budget.chapters.json"
+ },
+ {
   "guid": "fvr-2026-12-31-hinojosa-tx-ice-order",
   "title": "Texas New Governor and Abbott's Immigration Order",
   "description": "A market asks whether Gina Hinojosa will formally revoke Greg Abbott's Executive Order GA-54 on state assistance to federal immigration enforcement by one of four deadlines through early 2028 (KXTXICEREVOKE-26DEC). This episode explains how the situation arose, the governor's incentives and hurdles, where the three models differ in their qualitative views, and what to watch next.",
